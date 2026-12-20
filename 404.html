@@ -1,4 +1,43 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found | Rockhound Maps Field Shop</title><meta name="robots" content="noindex">
-<link rel="icon" href="favicon.ico"><style>body{margin:0;background:#f7f5ee;color:#25382c;font:17px/1.65 Arial}main{max-width:800px;margin:auto;padding:48px 24px}h1{font-family:Georgia}a{color:#294b37;font-weight:bold}</style></head>
+<link rel="icon" href="favicon.ico"><style>body{margin:0;background:#f7f5ee;color:#25382c;font:17px/1.65 Arial}main{max-width:800px;margin:auto;padding:48px 24px}h1{font-family:Georgia}a{color:#294b37;font-weight:bold}
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
+</style></head>
 <body><main><h1>That page has moved</h1><p>The shop was rebuilt around buying guides. Start with the <a href="index.html">rockhounding gear hub</a>, <a href="best-rock-hammer.html">best rock hammer</a>, or <a href="rockhounding-kit-checklist.html">kit checklist</a>.</p></main></body></html>

@@ -20,10 +20,49 @@ h1,h2,h3{font-family:Georgia,serif;line-height:1.15;color:#1e3327}h1{font-size:c
 table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #ddd6c4;padding:10px;text-align:left;vertical-align:top}
 .filters button{margin:4px;padding:8px 14px;border-radius:999px;border:1px solid #294b37;background:#fff;color:#294b37;cursor:pointer;font-weight:bold}
 .filters button.active{background:#294b37;color:#fff}small{color:#526053}footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Estwing 13 oz vs 22 oz Rock Hammer: Which Weight? | Rockhound Maps", "description": "13 oz vs 22 oz rock pick compared: precision, breaking power, hike weight and who should buy each Estwing-style geologist hammer.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/estwing-13oz-vs-22oz-rock-hammer.html"}</script></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks are research-based from listing specifications unless stated otherwise — check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
-<h1>13 oz vs 22 oz rock hammer</h1><p class="lede">Short answer: 22 oz breaks, 13 oz trims. Most beginners should start at 22 oz; fossil and crystal hunters often prefer 13 oz plus chisels.</p><table><tr><th>Factor</th><th>Option A</th><th>Option B</th><th>Verdict</th></tr><tr><td>Breaking geodes/matrix</td><td>Limited</td><td>Strong</td><td>22 oz</td></tr><tr><td>Precise trimming</td><td>Excellent control</td><td>Clumsier</td><td>13 oz</td></tr><tr><td>Long hikes</td><td>Light in pack</td><td>Noticeable weight</td><td>13 oz</td></tr><tr><td>Beginner versatility</td><td>Needs chisel help</td><td>Does more alone</td><td>22 oz</td></tr><tr><td>Fatigue</td><td>Lower</td><td>Higher</td><td>13 oz</td></tr></table><section class="card"><h3>Estwing E13P 13 oz</h3><img src="images/supplied/b00bnqr44k-hero.webp" alt="Illustration — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px">
+<h1>13 oz vs 22 oz rock hammer</h1><p class="lede">Short answer: 22 oz breaks, 13 oz trims. Most beginners should start at 22 oz; fossil and crystal hunters often prefer 13 oz plus chisels.</p><table><tr><th>Factor</th><th>Option A</th><th>Option B</th><th>Verdict</th></tr><tr><td>Breaking geodes/matrix</td><td>Limited</td><td>Strong</td><td>22 oz</td></tr><tr><td>Precise trimming</td><td>Excellent control</td><td>Clumsier</td><td>13 oz</td></tr><tr><td>Long hikes</td><td>Light in pack</td><td>Noticeable weight</td><td>13 oz</td></tr><tr><td>Beginner versatility</td><td>Needs chisel help</td><td>Does more alone</td><td>22 oz</td></tr><tr><td>Fatigue</td><td>Lower</td><td>Higher</td><td>13 oz</td></tr></table><section class="card"><h3>Estwing E13P 13 oz</h3><img src="images/estwing-rock-pick-13oz-smooth-face-leather.webp" alt="Illustration — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px">
 <p><strong>Best for:</strong> precision, students, long hikes</p><p><strong>Why it made the list:</strong> One-piece forged, leather grip, smooth face + point.</p><p><strong>Trade-offs:</strong> Less breaking power.</p><p><strong>Skip it if:</strong> geodes are your main target.</p>
 <p><a class="button" href="https://www.amazon.com/dp/B00BNQR44K?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><p>For a 22 oz pick, compare <a href="efficere-vs-mutt-tools-rock-hammer.html">Efficere vs Mutt Tools</a> or read the <a href="best-rock-hammer.html">full hammer guide</a>.</p></main><footer><p>Rockhound Maps Field Shop · <a href="disclosure.html">Affiliate disclosure</a> · <a href="about.html">How we choose</a> · <a href="articles.html">All guides</a></p>
 <small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small></footer></body></html>

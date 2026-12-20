@@ -21,9 +21,48 @@ h1{font-size:clamp(34px,5vw,54px)} .lede{font-size:20px}
 .disclosure{background:#efe9d8;border-left:4px solid #294b37;padding:12px 16px}
 table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #ddd6c4;padding:10px;text-align:left;vertical-align:top}
 small{color:#526053} footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Best UV flashlight for fluorescent minerals", "description": "365nm filtered longwave vs 395nm UV flashlights for fluorescent minerals: what to buy, what to avoid, and honest notes on budget black lights.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/best-uv-flashlight-for-minerals.html"}</script></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
 <nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks below are research-based from manufacturer/listing specifications unless stated otherwise — check the Amazon listing for current price, options and included items before buying.</p>
 <h1>Best UV flashlight for fluorescent minerals</h1><p class="lede">Honest answer first: most cheap 395nm black lights are poor mineral lights. For fluorescent minerals you generally want a filtered 365nm longwave light, used in darkness with UV eye protection.</p>
@@ -32,10 +71,10 @@ small{color:#526053} footer{border-top:1px solid #ddd6c4}
 <tr><td>Fluorescence</td><td>Stronger response from many minerals</td><td>Weak, washed out by visible purple light</td></tr>
 <tr><td>Best for</td><td>Mineral hunting, shows, night collecting where allowed</td><td>Scorpions, pet stains, resin curing</td></tr>
 <tr><td>Price</td><td>Higher</td><td>Cheap</td></tr></table>
-<p><strong>Catalog gap we are fixing:</strong> our current listings below are 395nm/general black lights. We list them for scorpion/stain use, not as top mineral picks, and will add a filtered 365nm pick after verifying specifications. Do not buy a 395nm light expecting Franklin-style fluorescence.</p><section class="card"><h3>MOWETOO 395nm UV + white flashlight</h3><img src="images/supplied/b09hh64g4g-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> scorpions, stains, general camp use — not serious mineral fluorescence</p>
+<p><strong>Catalog gap we are fixing:</strong> our current listings below are 395nm/general black lights. We list them for scorpion/stain use, not as top mineral picks, and will add a filtered 365nm pick after verifying specifications. Do not buy a 395nm light expecting Franklin-style fluorescence.</p><section class="card"><h3>MOWETOO 395nm UV + white flashlight</h3><img src="images/evteck-mowetoo-uv-flashlight-395nm-black-light.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> scorpions, stains, general camp use — not serious mineral fluorescence</p>
 <p><strong>Why it made the list:</strong> Dual UV/white output in a portable zoomable body; handy around camp.</p><p><strong>Trade-offs:</strong> 395nm output with visible light spill limits mineral fluorescence.</p>
 <p><strong>Skip it if:</strong> fluorescent minerals are your main goal — wait for a filtered 365nm light.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B09HH64G4G?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>GLOSSDAY 100 LED UV black light</h3><img src="images/supplied/b07p1rr9km-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> pet stains and scorpion spotting</p>
+<p><a class="button" href="https://www.amazon.com/dp/B09HH64G4G?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>GLOSSDAY 100 LED UV black light</h3><img src="images/glossday-uv-flashlight-black-light-100-led.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> pet stains and scorpion spotting</p>
 <p><strong>Why it made the list:</strong> Wide 100-LED array covers a broad area at close range.</p><p><strong>Trade-offs:</strong> Bulky for a pocket and not a focused mineral light.</p>
 <p><strong>Skip it if:</strong> you want to identify fluorescent specimens in the field.</p>
 <p><a class="button" href="https://www.amazon.com/dp/B07P1RR9KM?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><h2>Frequently asked questions</h2><h3>Can I collect fluorescent minerals at night anywhere?</h3><p>No. Night access and collecting rules vary by land manager and site. Confirm permission before any night trip.</p><h3>Do I need UV glasses?</h3><p>Yes — use UV-protective eyewear and never look directly into a UV light.</p></main>

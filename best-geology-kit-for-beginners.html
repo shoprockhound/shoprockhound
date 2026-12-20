@@ -21,22 +21,61 @@ h1{font-size:clamp(34px,5vw,54px)} .lede{font-size:20px}
 .disclosure{background:#efe9d8;border-left:4px solid #294b37;padding:12px 16px}
 table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #ddd6c4;padding:10px;text-align:left;vertical-align:top}
 small{color:#526053} footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Best geology kit for beginners", "description": "Compare beginner geology and rockhounding kits by hammer weight, chisels, safety glasses, loupe and bag: INCLY, ARTKUNST, TZDTMEOS and teen/adult kits.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/best-geology-kit-for-beginners.html"}</script></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
 <nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks below are research-based from manufacturer/listing specifications unless stated otherwise — check the Amazon listing for current price, options and included items before buying.</p>
 <h1>Best geology kit for beginners</h1><p class="lede">A good beginner kit is not the one with the most pieces. It is a properly weighted hammer, guarded chisels, eye protection and a loupe you will actually carry.</p>
-<h2>How we chose</h2><p>Hammer/sledge weight, number and guarding of chisels, included eye protection, loupe, bag quality, and total carry weight. Piece counts inflated with filler rank lower.</p><section class="card"><h3>INCLY 7-piece kit — 3 lb sledge + 32 oz rock hammer</h3><img src="images/supplied/b0d7lwkp3z-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> serious beginners who will break rock</p>
+<h2>How we chose</h2><p>Hammer/sledge weight, number and guarding of chisels, included eye protection, loupe, bag quality, and total carry weight. Piece counts inflated with filler rank lower.</p><section class="card"><h3>INCLY 7-piece kit — 3 lb sledge + 32 oz rock hammer</h3><img src="images/incly-7pcs-geology-rock-pick-equipment-kit.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> serious beginners who will break rock</p>
 <p><strong>Why it made the list:</strong> Both a 3 lb sledge and a 32 oz pick, plus two chisels, safety glasses and a jeweler's loupe — the most complete breaking setup here.</p><p><strong>Trade-offs:</strong> Heavy. This is car-to-site gear, not a long-hike kit.</p>
 <p><strong>Skip it if:</strong> you mostly beachcomb agates — a bag, scoop and loupe serve you better.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B0D7LWKP3Z?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>TZDTMEOS 4-piece starter kit</h3><img src="images/supplied/b0c3mh1qhn-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> first kit, students, gift buyers</p>
+<p><a class="button" href="https://www.amazon.com/dp/B0D7LWKP3Z?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>TZDTMEOS 4-piece starter kit</h3><img src="images/4pcs-geology-rock-pick-hammer-kit-geology.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> first kit, students, gift buyers</p>
 <p><strong>Why it made the list:</strong> 32 oz hammer, guarded chisel, anti-fog goggles and 10x loupe: the essentials without filler.</p><p><strong>Trade-offs:</strong> No sledge and only one chisel, so hard matrix work is limited.</p>
 <p><strong>Skip it if:</strong> you plan fee-mine digging in hard rock every weekend.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B0C3MH1QHN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>ARTKUNST 17-piece geology kit</h3><img src="images/supplied/b0b1pmdhyn-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> buyers who want accessories in one bag</p>
+<p><a class="button" href="https://www.amazon.com/dp/B0C3MH1QHN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>ARTKUNST 17-piece geology kit</h3><img src="images/17pcs-geology-rock-pick-kit-rockhounding-equipment.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> buyers who want accessories in one bag</p>
 <p><strong>Why it made the list:</strong> 32 oz hammer, three steel chisels, carrying bag and field accessories in one purchase.</p><p><strong>Trade-offs:</strong> Check which of the 17 pieces you will truly carry; accessory quality varies in big kits.</p>
 <p><strong>Skip it if:</strong> you prefer buying fewer, better tools individually.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B0B1PMDHYN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Rockhounding tool kit for teens & adults (6-piece, backpack)</h3><img src="images/supplied/b0d1mj5ldb-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> teens, families, organised beginners</p>
+<p><a class="button" href="https://www.amazon.com/dp/B0B1PMDHYN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Rockhounding tool kit for teens & adults (6-piece, backpack)</h3><img src="images/rockhounding-tool-kit-teens-adults-rock-collecting.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> teens, families, organised beginners</p>
 <p><strong>Why it made the list:</strong> Hammer, chisel and digging/brushing tools plus loupe in a small backpack — easy to grab and go.</p><p><strong>Trade-offs:</strong> Confirm hammer weight and chisel guarding on the listing before buying for hard rock.</p>
 <p><strong>Skip it if:</strong> you need a sledge for geodes or quarry work.</p>
 <p><a class="button" href="https://www.amazon.com/dp/B0D1MJ5LDB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><h2>Frequently asked questions</h2><h3>Is a geology kit worth it, or should I buy tools separately?</h3><p>A kit is worth it for your first season if it includes eye protection and a loupe. Upgrade the hammer first when you know your trip style.</p><h3>What safety gear is non-negotiable?</h3><p>Eye protection whenever striking rock, plus gloves and sturdy footwear. Never strike hardened tools against each other.</p></main>

@@ -21,21 +21,60 @@ h1{font-size:clamp(34px,5vw,54px)} .lede{font-size:20px}
 .disclosure{background:#efe9d8;border-left:4px solid #294b37;padding:12px 16px}
 table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #ddd6c4;padding:10px;text-align:left;vertical-align:top}
 small{color:#526053} footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rockhounding field guides", "description": "National and state rockhounding and mineral identification field guides for the US, Arizona and California, to pair with Rockhound Maps location guides.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/field-guides.html"}</script></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
 <nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks below are research-based from manufacturer/listing specifications unless stated otherwise — check the Amazon listing for current price, options and included items before buying.</p>
-<h1>Rockhounding field guides</h1><p class="lede">Pair a location guide (where to go, who manages the land) with an identification guide (what you found). Waterproof spiral guides survive field use best.</p><section class="card"><h3>Rocks and Minerals of the United States — waterproof field guide</h3><img src="images/supplied/b0fqwqdwsf-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> beginners identifying finds anywhere in the US</p>
+<h1>Rockhounding field guides</h1><p class="lede">Pair a location guide (where to go, who manages the land) with an identification guide (what you found). Waterproof spiral guides survive field use best.</p><section class="card"><h3>Rocks and Minerals of the United States — waterproof field guide</h3><img src="images/rocks-minerals-united-states-identification-field-guide.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> beginners identifying finds anywhere in the US</p>
 <p><strong>Why it made the list:</strong> Waterproof spiral format with 120+ rocks/minerals and 300+ photos, made for field use.</p><p><strong>Trade-offs:</strong> A national guide cannot replace state/site rules — always check land-manager guidance.</p>
 <p><strong>Skip it if:</strong> you only collect in one state and want site-level detail.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B0FQWQDWSF?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>The Complete U.S. Rockhounding Guide</h3><img src="images/supplied/b0g43twybq-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> new rockhounders who want the full hobby overview</p>
+<p><a class="button" href="https://www.amazon.com/dp/B0FQWQDWSF?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>The Complete U.S. Rockhounding Guide</h3><img src="images/complete-u-s-rockhounding-guide-learn-how.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> new rockhounders who want the full hobby overview</p>
 <p><strong>Why it made the list:</strong> Covers finding, identifying and collecting rocks, gems, fossils and crystals, with legal/safe collecting notes.</p><p><strong>Trade-offs:</strong> Broad scope means less depth per state than a dedicated state guide.</p>
 <p><strong>Skip it if:</strong> you already know the basics and need identification photos in the field.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B0G43TWYBQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Rockhounding Arizona (3rd edition)</h3><img src="images/supplied/1493058304-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> Arizona trips: agate, fire agate, quartz country</p>
+<p><a class="button" href="https://www.amazon.com/dp/B0G43TWYBQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Rockhounding Arizona (3rd edition)</h3><img src="images/rockhounding-arizona-guide-state-s-best-rockhounding.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> Arizona trips: agate, fire agate, quartz country</p>
 <p><strong>Why it made the list:</strong> State site guide by veteran rockhound/geologist Robert Beard; pair with our Arizona destination guides and current BLM rules.</p><p><strong>Trade-offs:</strong> Printed site details age — verify access, claims and road conditions before travelling.</p>
 <p><strong>Skip it if:</strong> you do not collect in Arizona.</p>
-<p><a class="button" href="https://www.amazon.com/dp/1493058304?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>California Rocks and Minerals — waterproof field guide</h3><img src="images/supplied/b0ft3mnk9r-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> California beach and desert collecting</p>
+<p><a class="button" href="https://www.amazon.com/dp/1493058304?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>California Rocks and Minerals — waterproof field guide</h3><img src="images/california-rocks-minerals-identification-field-guide-waterproof.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> California beach and desert collecting</p>
 <p><strong>Why it made the list:</strong> Waterproof spiral identification guide for 120+ California rocks/minerals with photos and where to find them.</p><p><strong>Trade-offs:</strong> Identification help is not collecting permission; California site rules vary widely.</p>
 <p><strong>Skip it if:</strong> you collect mainly outside California.</p>
 <p><a class="button" href="https://www.amazon.com/dp/B0FT3MNK9R?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section></main>

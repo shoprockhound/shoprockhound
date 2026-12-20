@@ -20,92 +20,131 @@ table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid
 .filters button.active{background:#294b37;color:#fff}
 input[type=search]{padding:11px 14px;border:1px solid #cbbf9d;border-radius:999px;width:min(420px,100%);font-size:16px}
 small{color:#526053}footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
 <h1>Best camping gear for rockhounding trips</h1><p class="lede">Remote geodes, desert agate and fee mines reward campers: arrive early, hunt cool hours, sort specimens at camp. Prioritise shade, light, water, power and sleep.</p>
 <h2>Shade &amp; shelter</h2><p>A canopy makes specimen sorting and lunch bearable in desert sun; a tent sized one person larger than your group stores gear and finds.</p>
 <div class="grid"><article class="product" data-sub="Canopy Tent" data-name="crown shades 10x10 pop up canopy with 1 side wall, beach canopy tent, black">
 <span class="badge">Canopy Tent</span>
-<img src="images/supplied/b0bkpkq7hp-hero.webp" alt="Studio view of black pop-up outdoor shade canopy with side wall." loading="lazy" width="640" height="640">
+<img src="images/crown-shades-10x10-pop-up-canopy-1.webp" alt="Studio view of black pop-up outdoor shade canopy with side wall." loading="lazy" width="640" height="640">
 <h3>CROWN SHADES 10x10 Pop Up Canopy with 1 Side Wall, Beach Canopy Tent, Black</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0BKPKQ7HP?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/crown-shades-10x10-pop-up-canopy-1.html">Details</a></p></article><article class="product" data-sub="Cube Tent / Canopy Attachment" data-name="unp cube tent for camping, 10x10 pop up canopy attachment">
 <span class="badge">Cube Tent / Canopy Attachment</span>
-<img src="images/supplied/b0d4qbc8rv-hero.webp" alt="Studio view of screened canopy room attachment." loading="lazy" width="640" height="640">
+<img src="images/unp-cube-tent-camping-10x10-pop-up.webp" alt="Studio view of screened canopy room attachment." loading="lazy" width="640" height="640">
 <h3>UNP Cube Tent for Camping, 10x10 Pop Up Canopy Attachment</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D4QBC8RV?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/unp-cube-tent-camping-10x10-pop-up.html">Details</a></p></article><article class="product" data-sub="Tent" data-name="unp 6 person tent for camping, waterproof family cabin tent with rainfly">
 <span class="badge">Tent</span>
-<img src="images/supplied/b0bdkk2dxy-hero.webp" alt="Studio view of teal and gray family camping cabin tent." loading="lazy" width="640" height="640">
+<img src="images/unp-6-person-tent-camping-waterproof-family.webp" alt="Studio view of teal and gray family camping cabin tent." loading="lazy" width="640" height="640">
 <h3>UNP 6 Person Tent for Camping, Waterproof Family Cabin Tent with Rainfly</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0BDKK2DXY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/unp-6-person-tent-camping-waterproof-family.html">Details</a></p></article><article class="product" data-sub="Canopy Tent" data-name="crown shades 10x10 pop up canopy tent with one push setup, forest green">
 <span class="badge">Canopy Tent</span>
-<img src="images/supplied/b0bqy4n3my-hero.webp" alt="Studio view of forest-green pop-up shade canopy." loading="lazy" width="640" height="640">
+<img src="images/crown-shades-10x10-pop-up-canopy-tent.webp" alt="Studio view of forest-green pop-up shade canopy." loading="lazy" width="640" height="640">
 <h3>CROWN SHADES 10x10 Pop Up Canopy Tent with One Push Setup, Forest Green</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0BQY4N3MY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/crown-shades-10x10-pop-up-canopy-tent.html">Details</a></p></article></div>
 <h2>Light for sorting &amp; UV nights</h2><p>Lanterns for camp, headlamps for trails. For fluorescent minerals you still need a proper UV light — see our <a href="best-uv-flashlight-for-minerals.html">365nm vs 395nm guide</a>.</p>
 <div class="grid"><article class="product" data-sub="Headlamp" data-name="lhknl headlamp flashlight, rechargeable led head lamps with white/red light (2-pack / 4-pack)">
 <span class="badge">Headlamp</span>
-<img src="images/supplied/b08d66hcxw-hero.webp" alt="Studio view of pair of compact black elastic-strap camping headlamps." loading="lazy" width="640" height="640">
+<img src="images/lhknl-headlamp-flashlight-rechargeable-led-head-lamps.webp" alt="Studio view of pair of compact black elastic-strap camping headlamps." loading="lazy" width="640" height="640">
 <h3>LHKNL Headlamp Flashlight, Rechargeable LED Head Lamps with White/Red Light (2-Pack / 4-Pack)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08D66HCXW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lhknl-headlamp-flashlight-rechargeable-led-head-lamps.html">Details</a></p></article><article class="product" data-sub="Camping Lantern" data-name="gearlight camping lantern - 2 portable led battery powered lantern with magnetic base">
 <span class="badge">Camping Lantern</span>
-<img src="images/supplied/b08q38992d-hero.webp" alt="Studio view of two dark gray collapsible camping lanterns." loading="lazy" width="640" height="640">
+<img src="images/gearlight-camping-lantern-2-portable-led-battery.webp" alt="Studio view of two dark gray collapsible camping lanterns." loading="lazy" width="640" height="640">
 <h3>GearLight Camping Lantern - 2 Portable LED Battery Powered Lantern with Magnetic Base</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08Q38992D?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/gearlight-camping-lantern-2-portable-led-battery.html">Details</a></p></article><article class="product" data-sub="Camping Lantern" data-name="lepro 1000lm battery powered led camping lantern with 4 light modes, green (2-pack)">
 <span class="badge">Camping Lantern</span>
-<img src="images/supplied/b07d4gs3nl-hero.webp" alt="Studio view of pair of green portable LED camping lanterns." loading="lazy" width="640" height="640">
+<img src="images/lepro-1000lm-battery-powered-led-camping-lantern.webp" alt="Studio view of pair of green portable LED camping lanterns." loading="lazy" width="640" height="640">
 <h3>Lepro 1000LM Battery Powered LED Camping Lantern with 4 Light Modes, Green (2-Pack)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07D4GS3NL?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lepro-1000lm-battery-powered-led-camping-lantern.html">Details</a></p></article><article class="product" data-sub="Headlamp" data-name="gearlight led headlamp 2-pack, battery powered (aaa batteries not included), head lamp for running/camping">
 <span class="badge">Headlamp</span>
-<img src="images/supplied/b07qgrwznb-hero.webp" alt="Studio view of pair of black and red elastic camping headlamps." loading="lazy" width="640" height="640">
+<img src="images/gearlight-led-headlamp-2-pack-battery-powered.webp" alt="Studio view of pair of black and red elastic camping headlamps." loading="lazy" width="640" height="640">
 <h3>GearLight LED Headlamp 2-Pack, Battery Powered (AAA Batteries Not Included), Head Lamp for Running/Camping</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07QGRWZNB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/gearlight-led-headlamp-2-pack-battery-powered.html">Details</a></p></article><article class="product" data-sub="Headlamp" data-name="headlamp rechargeable 2pcs, 230 degree wide beam head lamp led with motion sensor">
 <span class="badge">Headlamp</span>
-<img src="images/supplied/b0b4kk73nb-hero.webp" alt="Studio view of black wide-beam elastic headlamp bands." loading="lazy" width="640" height="640">
+<img src="images/headlamp-rechargeable-2pcs-230-degree-wide-beam-camping.webp" alt="Studio view of black wide-beam elastic headlamp bands." loading="lazy" width="640" height="640">
 <h3>Headlamp Rechargeable 2PCS, 230 Degree Wide Beam Head Lamp LED with Motion Sensor</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0B4KK73NB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/headlamp-rechargeable-2pcs-230-degree-wide-beam-camping.html">Details</a></p></article><article class="product" data-sub="Camping Lantern" data-name="mallome camping lights led lantern flashlights, battery operated tent lanterns (2 pack)">
 <span class="badge">Camping Lantern</span>
-<img src="images/supplied/b0ggwhj8xj-hero.webp" alt="Studio view of pair of small charcoal collapsible camping lanterns." loading="lazy" width="640" height="640">
+<img src="images/mallome-camping-lights-led-lantern-flashlights-battery.webp" alt="Studio view of pair of small charcoal collapsible camping lanterns." loading="lazy" width="640" height="640">
 <h3>MalloMe Camping Lights LED Lantern Flashlights, Battery Operated Tent Lanterns (2 Pack)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0GGWHJ8XJ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mallome-camping-lights-led-lantern-flashlights-battery.html">Details</a></p></article></div>
 <h2>Water, power &amp; safety</h2><div class="grid"><article class="product" data-sub="Solar Power Bank" data-name="blavor solar power bank 10,000mah portable wireless charger for cell phones, 20w usb-c">
 <span class="badge">Solar Power Bank</span>
-<img src="images/supplied/b07fdxdb3w-hero.webp" alt="Studio view of portable black solar charging power bank." loading="lazy" width="640" height="640">
+<img src="images/blavor-solar-power-bank-10-000mah-portable-camping.webp" alt="Studio view of portable black solar charging power bank." loading="lazy" width="640" height="640">
 <h3>BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones, 20W USB-C</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07FDXDB3W?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/blavor-solar-power-bank-10-000mah-portable-camping.html">Details</a></p></article><article class="product" data-sub="Water Container" data-name="camping water container 2.1 gallon collapsible water jug with spout">
 <span class="badge">Water Container</span>
-<img src="images/supplied/b0ftz5m84w-hero.webp" alt="Studio view of translucent collapsible camping water container." loading="lazy" width="640" height="640">
+<img src="images/camping-water-container-2-1-gallon-collapsible.webp" alt="Studio view of translucent collapsible camping water container." loading="lazy" width="640" height="640">
 <h3>Camping Water Container 2.1 Gallon Collapsible Water Jug with Spout</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FTZ5M84W?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/camping-water-container-2-1-gallon-collapsible.html">Details</a></p></article><article class="product" data-sub="First Aid Kit" data-name="mini first aid kit - 150 piece small waterproof eva hard shell case">
 <span class="badge">First Aid Kit</span>
-<img src="images/supplied/b0db794bkq-hero.webp" alt="Studio view of compact red hard-shell first aid case and wrapped supplies." loading="lazy" width="640" height="640">
+<img src="images/mini-first-aid-kit-150-piece-small-camping.webp" alt="Studio view of compact red hard-shell first aid case and wrapped supplies." loading="lazy" width="640" height="640">
 <h3>Mini First Aid Kit - 150 Piece Small Waterproof EVA Hard Shell Case</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0DB794BKQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mini-first-aid-kit-150-piece-small-camping.html">Details</a></p></article><article class="product" data-sub="Power Station" data-name="jackery explorer 300 portable power station, 292wh, backup lifepo4 battery, solar generator">
 <span class="badge">Power Station</span>
-<img src="images/supplied/b082tmbyr6-hero.webp" alt="Studio view of charcoal portable power station." loading="lazy" width="640" height="640">
+<img src="images/jackery-explorer-300-portable-power-station-292wh.webp" alt="Studio view of charcoal portable power station." loading="lazy" width="640" height="640">
 <h3>Jackery Explorer 300 Portable Power Station, 292Wh, Backup LiFePO4 Battery, Solar Generator</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B082TMBYR6?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/jackery-explorer-300-portable-power-station-292wh.html">Details</a></p></article><article class="product" data-sub="Survival Kit" data-name="survival kit, 262pcs survival gear and supplies with first aid kit pouch and crossbody bag">
 <span class="badge">Survival Kit</span>
-<img src="images/supplied/b0d4765kkt-hero.webp" alt="Studio view of olive emergency preparedness bag and outdoor supplies." loading="lazy" width="640" height="640">
+<img src="images/survival-kit-262pcs-survival-gear-supplies-first-camping.webp" alt="Studio view of olive emergency preparedness bag and outdoor supplies." loading="lazy" width="640" height="640">
 <h3>Survival Kit, 262Pcs Survival Gear and Supplies with First Aid Kit Pouch and Crossbody Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D4765KKT?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/survival-kit-262pcs-survival-gear-supplies-first-camping.html">Details</a></p></article><article class="product" data-sub="Water Filter" data-name="lifestraw personal water filter for hiking, travel and emergency, blue, 1pk">
 <span class="badge">Water Filter</span>
-<img src="images/supplied/b006qf3tw4-hero.webp" alt="Studio view of blue personal outdoor water filter straw." loading="lazy" width="640" height="640">
+<img src="images/lifestraw-personal-water-filter-hiking-travel-emergency.webp" alt="Studio view of blue personal outdoor water filter straw." loading="lazy" width="640" height="640">
 <h3>LifeStraw Personal Water Filter for Hiking, Travel and Emergency, Blue, 1PK</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B006QF3TW4?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lifestraw-personal-water-filter-hiking-travel-emergency.html">Details</a></p></article></div>

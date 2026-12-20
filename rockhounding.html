@@ -20,135 +20,174 @@ table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid
 .filters button.active{background:#294b37;color:#fff}
 input[type=search]{padding:11px 14px;border:1px solid #cbbf9d;border-radius:999px;width:min(420px,100%);font-size:16px}
 small{color:#526053}footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
 <h1>Rockhounding gear for rockhounding trips</h1><p class="lede">Tools for finding, breaking, carrying and identifying specimens — matched to the location guides on Rockhound Maps.</p>
 <p><strong>25 products</strong> · <a href="best-rockhounding-gear.html">Read the buying guide first →</a></p>
 <p><input type="search" id="q" placeholder="Search rockhounding gear…" aria-label="Search Rockhounding gear"></p><div class="filters"><button class="active" data-f="all">All</button><button data-f="Anti-Theft Tour Bag">Anti-Theft Tour Bag</button><button data-f="Backpack">Backpack</button><button data-f="Book / Field Guide">Book / Field Guide</button><button data-f="Book / Rockhounding Guide">Book / Rockhounding Guide</button><button data-f="Camping Lantern">Camping Lantern</button><button data-f="Canvas Messenger / Sling Bag">Canvas Messenger / Sling Bag</button><button data-f="Canvas Messenger Bag">Canvas Messenger Bag</button><button data-f="Field Bag / Sling">Field Bag / Sling</button><button data-f="Geology / Rockhounding Kit">Geology / Rockhounding Kit</button><button data-f="Geology Kit / Gift Set">Geology Kit / Gift Set</button><button data-f="Packable Sling Bag">Packable Sling Bag</button><button data-f="Rock Collecting Bag / Pouch">Rock Collecting Bag / Pouch</button><button data-f="Rock Hammer / Rock Pick">Rock Hammer / Rock Pick</button><button data-f="Rock Tumbler">Rock Tumbler</button><button data-f="Sling Bag / Daypack">Sling Bag / Daypack</button><button data-f="Tactical Backpack 45L">Tactical Backpack 45L</button><button data-f="UV + White Flashlight">UV + White Flashlight</button><button data-f="UV Flashlight">UV Flashlight</button></div>
 <div class="grid" id="products"><article class="product" data-sub="Rock Hammer / Rock Pick" data-name="efficere 22oz rock pick">
 <span class="badge">Rock Hammer / Rock Pick</span>
-<img src="images/supplied/b074gygqxy-hero.webp" alt="Generic forged steel rock pick hammer with a pointed tip and black grip on a studio surface." loading="lazy" width="640" height="640">
+<img src="images/efficere-22-ounce-all-steel-rock-pick.webp" alt="Generic forged steel rock pick hammer with a pointed tip and black grip on a studio surface." loading="lazy" width="640" height="640">
 <h3>EFFICERE 22oz Rock Pick</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B074GYGQXY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/efficere-22-ounce-all-steel-rock-pick.html">Details</a></p></article><article class="product" data-sub="Rock Hammer / Rock Pick" data-name="mutt tools 22oz rock hammer">
 <span class="badge">Rock Hammer / Rock Pick</span>
-<img src="images/supplied/b0cgs1v2pg-hero.webp" alt="Studio view of orange-and-black handled geological rock pick." loading="lazy" width="640" height="640">
+<img src="images/rock-hammer-22-oz-geologist-rock-pick.webp" alt="Studio view of orange-and-black handled geological rock pick." loading="lazy" width="640" height="640">
 <h3>Mutt Tools 22oz Rock Hammer</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CGS1V2PG?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rock-hammer-22-oz-geologist-rock-pick.html">Details</a></p></article><article class="product" data-sub="Geology / Rockhounding Kit" data-name="artkunst 17pcs geology kit">
 <span class="badge">Geology / Rockhounding Kit</span>
-<img src="images/supplied/b0b1pmdhyn-hero.webp" alt="Generic olive field satchel, safety goggles, gloves, magnifier, compass, brush and mineral samples." loading="lazy" width="640" height="640">
+<img src="images/17pcs-geology-rock-pick-kit-rockhounding-equipment.webp" alt="Generic olive field satchel, safety goggles, gloves, magnifier, compass, brush and mineral samples." loading="lazy" width="640" height="640">
 <h3>ARTKUNST 17PCS Geology Kit</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0B1PMDHYN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/17pcs-geology-rock-pick-kit-rockhounding-equipment.html">Details</a></p></article><article class="product" data-sub="Geology / Rockhounding Kit" data-name="incly 7pcs geology kit (3lb sledge)">
 <span class="badge">Geology / Rockhounding Kit</span>
-<img src="images/supplied/b0d7lwkp3z-hero.webp" alt="Studio view of geology tool kit with a sledge, rock pick, chisels and safety glasses." loading="lazy" width="640" height="640">
+<img src="images/incly-7pcs-geology-rock-pick-equipment-kit.webp" alt="Studio view of geology tool kit with a sledge, rock pick, chisels and safety glasses." loading="lazy" width="640" height="640">
 <h3>INCLY 7PCS Geology Kit (3lb Sledge)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D7LWKP3Z?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/incly-7pcs-geology-rock-pick-equipment-kit.html">Details</a></p></article><article class="product" data-sub="Geology / Rockhounding Kit" data-name="tzdtmeos 4pcs geology kit">
 <span class="badge">Geology / Rockhounding Kit</span>
-<img src="images/supplied/b0c3mh1qhn-hero.webp" alt="Studio view of compact geology starter kit with a rock pick, guarded chisel, goggles and loupe." loading="lazy" width="640" height="640">
+<img src="images/4pcs-geology-rock-pick-hammer-kit-geology.webp" alt="Studio view of compact geology starter kit with a rock pick, guarded chisel, goggles and loupe." loading="lazy" width="640" height="640">
 <h3>TZDTMEOS 4pcs Geology Kit</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0C3MH1QHN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/4pcs-geology-rock-pick-hammer-kit-geology.html">Details</a></p></article><article class="product" data-sub="Book / Rockhounding Guide" data-name="complete u.s. rockhounding guide (book)">
 <span class="badge">Book / Rockhounding Guide</span>
-<img src="images/supplied/b0g43twybq-hero.webp" alt="Studio view of imaginary navy rockhounding paperback with a mineral-photo cover." loading="lazy" width="640" height="640">
+<img src="images/complete-u-s-rockhounding-guide-learn-how.webp" alt="Studio view of imaginary navy rockhounding paperback with a mineral-photo cover." loading="lazy" width="640" height="640">
 <h3>Complete U.S. Rockhounding Guide (Book)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0G43TWYBQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/complete-u-s-rockhounding-guide-learn-how.html">Details</a></p></article><article class="product" data-sub="Book / Field Guide" data-name="u.s. rocks &amp; minerals field guide">
 <span class="badge">Book / Field Guide</span>
-<img src="images/supplied/b0fqwqdwsf-hero.webp" alt="Generic spiral-bound rock and mineral field guide standing beside a quartz specimen." loading="lazy" width="640" height="640">
+<img src="images/rocks-minerals-united-states-identification-field-guide.webp" alt="Generic spiral-bound rock and mineral field guide standing beside a quartz specimen." loading="lazy" width="640" height="640">
 <h3>U.S. Rocks &amp; Minerals Field Guide</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FQWQDWSF?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rocks-minerals-united-states-identification-field-guide.html">Details</a></p></article><article class="product" data-sub="Book / Rockhounding Guide" data-name="rockhounding arizona (book)">
 <span class="badge">Book / Rockhounding Guide</span>
-<img src="images/supplied/1493058304-hero.webp" alt="Studio view of imaginary orange Arizona rockhounding guide with a desert landscape cover." loading="lazy" width="640" height="640">
+<img src="images/rockhounding-arizona-guide-state-s-best-rockhounding.webp" alt="Studio view of imaginary orange Arizona rockhounding guide with a desert landscape cover." loading="lazy" width="640" height="640">
 <h3>Rockhounding Arizona (Book)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/1493058304?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rockhounding-arizona-guide-state-s-best-rockhounding.html">Details</a></p></article><article class="product" data-sub="Book / Field Guide" data-name="california rocks &amp; minerals field guide">
 <span class="badge">Book / Field Guide</span>
-<img src="images/supplied/b0ft3mnk9r-hero.webp" alt="Studio view of imaginary green spiral California mineral guide with mineral photographs." loading="lazy" width="640" height="640">
+<img src="images/california-rocks-minerals-identification-field-guide-waterproof.webp" alt="Studio view of imaginary green spiral California mineral guide with mineral photographs." loading="lazy" width="640" height="640">
 <h3>California Rocks &amp; Minerals Field Guide</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FT3MNK9R?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/california-rocks-minerals-identification-field-guide-waterproof.html">Details</a></p></article><article class="product" data-sub="Geology / Rockhounding Kit" data-name="incly 15 pcs geology kit">
 <span class="badge">Geology / Rockhounding Kit</span>
-<img src="images/supplied/b0887rpkck-hero.webp" alt="Unbranded rockhounding equipment arranged with a rock hammer, chisels, safety goggles and canvas bag." loading="lazy" width="640" height="640">
+<img src="images/incly-15-pcs-geology-rock-pick-hammer.webp" alt="Unbranded rockhounding equipment arranged with a rock hammer, chisels, safety goggles and canvas bag." loading="lazy" width="640" height="640">
 <h3>INCLY 15 PCS Geology Kit</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0887RPKCK?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/incly-15-pcs-geology-rock-pick-hammer.html">Details</a></p></article><article class="product" data-sub="Rock Hammer / Rock Pick" data-name="estwing 13oz rock pick e13p">
 <span class="badge">Rock Hammer / Rock Pick</span>
-<img src="images/supplied/b00bnqr44k-hero.webp" alt="Generic forged steel geological rock pick with a stacked brown leather handle." loading="lazy" width="640" height="640">
+<img src="images/estwing-rock-pick-13oz-smooth-face-leather.webp" alt="Generic forged steel geological rock pick with a stacked brown leather handle." loading="lazy" width="640" height="640">
 <h3>ESTWING 13oz Rock Pick E13P</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B00BNQR44K?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/estwing-rock-pick-13oz-smooth-face-leather.html">Details</a></p></article><article class="product" data-sub="UV Flashlight" data-name="glossday 100 led uv flashlight">
 <span class="badge">UV Flashlight</span>
-<img src="images/supplied/b07p1rr9km-hero.webp" alt="Generic multi-LED UV flashlight with a broad circular light array." loading="lazy" width="640" height="640">
+<img src="images/glossday-uv-flashlight-black-light-100-led.webp" alt="Generic multi-LED UV flashlight with a broad circular light array." loading="lazy" width="640" height="640">
 <h3>GLOSSDAY 100 LED UV Flashlight</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07P1RR9KM?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/glossday-uv-flashlight-black-light-100-led.html">Details</a></p></article><article class="product" data-sub="Camping Lantern" data-name="lichamp led lantern 4 pack">
 <span class="badge">Camping Lantern</span>
-<img src="images/supplied/b08wwx5gtz-hero.webp" alt="Four generic collapsible camping lanterns, shown open and closed on a light studio surface." loading="lazy" width="640" height="640">
+<img src="images/lichamp-led-camping-lantern-4-pack-battery.webp" alt="Four generic collapsible camping lanterns, shown open and closed on a light studio surface." loading="lazy" width="640" height="640">
 <h3>Lichamp LED Lantern 4 Pack</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08WWX5GTZ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lichamp-led-camping-lantern-4-pack-battery.html">Details</a></p></article><article class="product" data-sub="UV + White Flashlight" data-name="mowetoo 395nm uv + white flashlight">
 <span class="badge">UV + White Flashlight</span>
-<img src="images/supplied/b09hh64g4g-hero.webp" alt="Studio view of compact dual-light cylindrical flashlight." loading="lazy" width="640" height="640">
+<img src="images/evteck-mowetoo-uv-flashlight-395nm-black-light.webp" alt="Studio view of compact dual-light cylindrical flashlight." loading="lazy" width="640" height="640">
 <h3>MOWETOO 395nm UV + White Flashlight</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09HH64G4G?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/evteck-mowetoo-uv-flashlight-395nm-black-light.html">Details</a></p></article><article class="product" data-sub="Backpack" data-name="swissgear 1900 scansmart backpack">
 <span class="badge">Backpack</span>
-<img src="images/supplied/b00eskyi4m-hero.webp" alt="Studio view of black and navy travel laptop backpack." loading="lazy" width="640" height="640">
+<img src="images/swissgear-1900-scansmart-laptop-backpack-travel-work.webp" alt="Studio view of black and navy travel laptop backpack." loading="lazy" width="640" height="640">
 <h3>SWISSGEAR 1900 ScanSmart Backpack</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B00ESKYI4M?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/swissgear-1900-scansmart-laptop-backpack-travel-work.html">Details</a></p></article><article class="product" data-sub="Sling Bag / Daypack" data-name="waterfly crossbody sling backpack">
 <span class="badge">Sling Bag / Daypack</span>
-<img src="images/supplied/b07t5d98rw-hero.webp" alt="Generic teal crossbody hiking sling backpack with front zip compartments." loading="lazy" width="640" height="640">
+<img src="images/waterfly-crossbody-sling-backpack-sling-bag-travel.webp" alt="Generic teal crossbody hiking sling backpack with front zip compartments." loading="lazy" width="640" height="640">
 <h3>WATERFLY Crossbody Sling Backpack</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07T5D98RW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/waterfly-crossbody-sling-backpack-sling-bag-travel.html">Details</a></p></article><article class="product" data-sub="Rock Collecting Bag / Pouch" data-name="eazziswitch belt-to-sling rock pouch">
 <span class="badge">Rock Collecting Bag / Pouch</span>
-<img src="images/supplied/b0g6zs1d4x-hero.webp" alt="Studio view of olive mesh rock collecting sling pouch." loading="lazy" width="640" height="640">
+<img src="images/rock-collecting-bag-foraging-pouch-belt-sling.webp" alt="Studio view of olive mesh rock collecting sling pouch." loading="lazy" width="640" height="640">
 <h3>EazziSwitch Belt-to-Sling Rock Pouch</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0G6ZS1D4X?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rock-collecting-bag-foraging-pouch-belt-sling.html">Details</a></p></article><article class="product" data-sub="Geology Kit / Gift Set" data-name="rockhounding tool kit teens &amp; adults (6pc)">
 <span class="badge">Geology Kit / Gift Set</span>
-<img src="images/supplied/b0d1mj5ldb-hero.webp" alt="Studio view of gray rockhounding backpack and hand tools." loading="lazy" width="640" height="640">
+<img src="images/rockhounding-tool-kit-teens-adults-rock-collecting.webp" alt="Studio view of gray rockhounding backpack and hand tools." loading="lazy" width="640" height="640">
 <h3>Rockhounding Tool Kit Teens &amp; Adults (6pc)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D1MJ5LDB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rockhounding-tool-kit-teens-adults-rock-collecting.html">Details</a></p></article><article class="product" data-sub="Packable Sling Bag" data-name="waterfly packable sling backpack">
 <span class="badge">Packable Sling Bag</span>
-<img src="images/supplied/b09bcw6yk4-hero.webp" alt="Studio view of teal lightweight packable hiking sling backpack." loading="lazy" width="640" height="640">
+<img src="images/waterfly-packable-sling-backpack-lightweight-crossbody-bag.webp" alt="Studio view of teal lightweight packable hiking sling backpack." loading="lazy" width="640" height="640">
 <h3>WATERFLY Packable Sling Backpack</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09BCW6YK4?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/waterfly-packable-sling-backpack-lightweight-crossbody-bag.html">Details</a></p></article><article class="product" data-sub="Tactical Backpack 45L" data-name="qt&amp;qy 45l tactical backpack">
 <span class="badge">Tactical Backpack 45L</span>
-<img src="images/supplied/b087ys1gk7-hero.webp" alt="Studio view of khaki modular hiking rucksack." loading="lazy" width="640" height="640">
+<img src="images/qt-qy-45l-military-tactical-backpacks-molle.webp" alt="Studio view of khaki modular hiking rucksack." loading="lazy" width="640" height="640">
 <h3>QT&amp;QY 45L Tactical Backpack</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B087YS1GK7?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/qt-qy-45l-military-tactical-backpacks-molle.html">Details</a></p></article><article class="product" data-sub="Canvas Messenger / Sling Bag" data-name="mygreen canvas crossbody bag">
 <span class="badge">Canvas Messenger / Sling Bag</span>
-<img src="images/supplied/b01mruam7h-hero.webp" alt="Studio view of brown canvas messenger sling bag." loading="lazy" width="640" height="640">
+<img src="images/mygreen-canvas-cross-body-messenger-bag-shoulder.webp" alt="Studio view of brown canvas messenger sling bag." loading="lazy" width="640" height="640">
 <h3>mygreen Canvas Crossbody Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01MRUAM7H?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mygreen-canvas-cross-body-messenger-bag-shoulder.html">Details</a></p></article><article class="product" data-sub="Field Bag / Sling" data-name="north face berkeley field bag">
 <span class="badge">Field Bag / Sling</span>
-<img src="images/supplied/b0cytjsw8t-hero.webp" alt="Studio view of compact black field sling bag." loading="lazy" width="640" height="640">
+<img src="images/north-face-berkeley-field-bag-black.webp" alt="Studio view of compact black field sling bag." loading="lazy" width="640" height="640">
 <h3>North Face Berkeley Field Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CYTJSW8T?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/north-face-berkeley-field-bag-black.html">Details</a></p></article><article class="product" data-sub="Canvas Messenger Bag" data-name="gootium canvas messenger bag">
 <span class="badge">Canvas Messenger Bag</span>
-<img src="images/supplied/b00do1249c-hero.webp" alt="Studio view of khaki canvas messenger satchel." loading="lazy" width="640" height="640">
+<img src="images/gootium-canvas-messenger-bag-vintage-crossbody-shoulder.webp" alt="Studio view of khaki canvas messenger satchel." loading="lazy" width="640" height="640">
 <h3>GOOTIUM Canvas Messenger Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B00DO1249C?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/gootium-canvas-messenger-bag-vintage-crossbody-shoulder.html">Details</a></p></article><article class="product" data-sub="Anti-Theft Tour Bag" data-name="travelon anti-theft heritage tour bag">
 <span class="badge">Anti-Theft Tour Bag</span>
-<img src="images/supplied/b01chx50fc-hero.webp" alt="Studio view of pewter gray travel crossbody bag." loading="lazy" width="640" height="640">
+<img src="images/travelon-anti-theft-heritage-tour-bag-pewter.webp" alt="Studio view of pewter gray travel crossbody bag." loading="lazy" width="640" height="640">
 <h3>Travelon Anti-Theft Heritage Tour Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01CHX50FC?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/travelon-anti-theft-heritage-tour-bag-pewter.html">Details</a></p></article><article class="product" data-sub="Rock Tumbler" data-name="komestone k1 rock tumbler 2.5lb">
 <span class="badge">Rock Tumbler</span>
-<img src="images/supplied/b09pyr2rrt-hero.webp" alt="Generic rotary rock tumbler with a black rubber barrel on a neutral studio background." loading="lazy" width="640" height="640">
+<img src="images/komestone-k1-rock-tumbler-kit-2-5lb.webp" alt="Generic rotary rock tumbler with a black rubber barrel on a neutral studio background." loading="lazy" width="640" height="640">
 <h3>KomeStone K1 Rock Tumbler 2.5LB</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09PYR2RRT?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/komestone-k1-rock-tumbler-kit-2-5lb.html">Details</a></p></article></div>

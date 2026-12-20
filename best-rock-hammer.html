@@ -21,9 +21,48 @@ h1{font-size:clamp(34px,5vw,54px)} .lede{font-size:20px}
 .disclosure{background:#efe9d8;border-left:4px solid #294b37;padding:12px 16px}
 table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #ddd6c4;padding:10px;text-align:left;vertical-align:top}
 small{color:#526053} footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Best rock hammer for rockhounding", "description": "Compare 22 oz and 13 oz rock picks for rockhounding: Estwing E13P, Efficere and Mutt Tools. Weight, tip, grip and who each hammer suits.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/best-rock-hammer.html"}</script></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
 <nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks below are research-based from manufacturer/listing specifications unless stated otherwise — check the Amazon listing for current price, options and included items before buying.</p>
 <h1>Best rock hammer for rockhounding</h1><p class="lede">For most beginners breaking geodes and trimming specimens, a 22 oz pointed pick is the workhorse. For precise fossil and crystal work, a lighter 13 oz pick gives control.</p>
@@ -33,13 +72,13 @@ small{color:#526053} footer{border-top:1px solid #ddd6c4}
 <table><tr><th>Pick</th><th>Weight</th><th>Best use</th><th>Watch out</th></tr>
 <tr><td>Estwing E13P</td><td>13 oz</td><td>Precise trimming, long hikes</td><td>Less breaking power</td></tr>
 <tr><td>Efficere</td><td>22 oz</td><td>Budget starter, geodes</td><td>Compact 11-inch length</td></tr>
-<tr><td>Mutt Tools</td><td>22 oz</td><td>Breaking stone, masonry-style work</td><td>Heavier in the pack</td></tr></table><section class="card"><h3>Estwing Rock Pick E13P — 13 oz, leather grip</h3><img src="images/supplied/b00bnqr44k-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> precise work, students, long hikes</p>
+<tr><td>Mutt Tools</td><td>22 oz</td><td>Breaking stone, masonry-style work</td><td>Heavier in the pack</td></tr></table><section class="card"><h3>Estwing Rock Pick E13P — 13 oz, leather grip</h3><img src="images/estwing-rock-pick-13oz-smooth-face-leather.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> precise work, students, long hikes</p>
 <p><strong>Why it made the list:</strong> USA-made, one-piece forged, smooth face and pointed tip with a genuine leather grip; the classic lightweight geologist pick.</p><p><strong>Trade-offs:</strong> 13 oz will not break hard matrix like a 22 oz pick or a sledge-and-chisel set.</p>
 <p><strong>Skip it if:</strong> you mainly crack geodes or break large rock — choose 22 oz or a kit with a sledge.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B00BNQR44K?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Efficere Rock Pick — 22 oz, 11 inch</h3><img src="images/supplied/b074gygqxy-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> beginners on a budget</p>
+<p><a class="button" href="https://www.amazon.com/dp/B00BNQR44K?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Efficere Rock Pick — 22 oz, 11 inch</h3><img src="images/efficere-22-ounce-all-steel-rock-pick.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> beginners on a budget</p>
 <p><strong>Why it made the list:</strong> All-steel 22 oz head with pointed tip and flat face in a compact size that fits a daypack.</p><p><strong>Trade-offs:</strong> Shorter handle means less leverage and your hand sits closer to the work.</p>
 <p><strong>Skip it if:</strong> you want a proven long-life tool or a longer handle.</p>
-<p><a class="button" href="https://www.amazon.com/dp/B074GYGQXY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Mutt Tools Rock Hammer — 22 oz</h3><img src="images/supplied/b0cgs1v2pg-hero.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> breaking stone and geodes</p>
+<p><a class="button" href="https://www.amazon.com/dp/B074GYGQXY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><section class="card"><h3>Mutt Tools Rock Hammer — 22 oz</h3><img src="images/rock-hammer-22-oz-geologist-rock-pick.webp" alt="Illustration of the product type — see Amazon listing for exact appearance" loading="lazy" width="640" height="640" style="max-width:320px;width:100%;height:auto;border-radius:8px"><p><strong>Best for:</strong> breaking stone and geodes</p>
 <p><strong>Why it made the list:</strong> 22 oz pointed pick with one-piece forged construction aimed at breaking stone, geodes and fossil work.</p><p><strong>Trade-offs:</strong> Weight adds up on strenuous hikes; check grip comfort for your hand size.</p>
 <p><strong>Skip it if:</strong> you do delicate fossil prep — pair a lighter pick with chisels instead.</p>
 <p><a class="button" href="https://www.amazon.com/dp/B0CGS1V2PG?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a></p></section><h2>Frequently asked questions</h2><h3>What weight rock hammer should a beginner buy?</h3><p>Start with 22 oz for general breaking and trimming. Choose 13 oz if you hike far or do precise work and will also carry chisels.</p><h3>Do I need chisels as well?</h3><p>For geodes, fossils and splitting rock along a line, yes. See our geology kit guide for hammer-and-chisel sets with eye protection.</p></main>

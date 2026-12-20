@@ -20,365 +20,404 @@ table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid
 .filters button.active{background:#294b37;color:#fff}
 input[type=search]{padding:11px 14px;border:1px solid #cbbf9d;border-radius:999px;width:min(420px,100%);font-size:16px}
 small{color:#526053}footer{border-top:1px solid #ddd6c4}
+
+/* mobile fixes */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}
+nav a{margin-right:0;white-space:nowrap}
+header>a{display:flex;align-items:center;gap:10px;min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+input[type=search],input[type=text]{width:100%;max-width:100%;padding:12px;font:inherit}
+.button{max-width:100%;text-align:center}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:640px){
+ body{font-size:16px}
+ header,main,footer{padding:16px 14px}
+ header{flex-direction:column;align-items:flex-start;gap:10px}
+ nav{gap:6px 12px;font-size:15px}
+ .hero{padding:32px 20px;background-position:65% center}
+ .hero h1{font-size:36px;line-height:1.08}
+ h1{font-size:32px}h2{font-size:25px}
+ .lede{font-size:18px}
+ .hero .button{display:block;width:100%;margin:8px 0}
+ .card,.product{padding:14px}
+ .filters button{padding:8px 11px;font-size:14px}
+}
+@media(max-width:380px){
+ nav{font-size:14px;gap:6px 10px}
+ .hero h1{font-size:31px}
+ header>a{font-size:15px}
+}
+
+/* hero buttons */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+.hero-cta .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;line-height:1.25;white-space:normal}
+@media(max-width:640px){
+ .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+ .hero-cta .button{width:100%;font-size:16px}
+}
 </style></head>
-<body><header><a href="index.html"><img src="images/logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
+<body><header><a href="index.html"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="index.html">Shop</a><a href="rockhounding.html">Rockhounding</a><a href="camping.html">Camping</a><a href="hiking.html">Hiking</a><a href="articles.html">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist.html">Checklist</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
 <h1>Hiking gear for rockhounding trips</h1><p class="lede">Rockhounding is hiking with a heavier pack on the way back. Footwear, socks, poles and layers decide whether you reach the outcrop — and return safely with specimens.</p>
 <p><strong>71 products</strong> · <a href="best-hiking-gear-for-rockhounding.html">Read the buying guide first →</a></p>
 <p><input type="search" id="q" placeholder="Search hiking gear…" aria-label="Search Hiking gear"></p><div class="filters"><button class="active" data-f="all">All</button><button data-f="Beanie">Beanie</button><button data-f="Bear Bell">Bear Bell</button><button data-f="Binoculars">Binoculars</button><button data-f="Body Wipes">Body Wipes</button><button data-f="First Aid Kit">First Aid Kit</button><button data-f="Folding Chair">Folding Chair</button><button data-f="Fun Hiking Socks">Fun Hiking Socks</button><button data-f="Hand Warmers">Hand Warmers</button><button data-f="Headbands">Headbands</button><button data-f="Headlamp">Headlamp</button><button data-f="Heated Gloves">Heated Gloves</button><button data-f="Heated Mittens">Heated Mittens</button><button data-f="Heated Vest">Heated Vest</button><button data-f="Hiking Book">Hiking Book</button><button data-f="Hiking Boots">Hiking Boots</button><button data-f="Hiking Pants">Hiking Pants</button><button data-f="Hiking Shoes">Hiking Shoes</button><button data-f="Hiking Socks">Hiking Socks</button><button data-f="Hydration Backpack">Hydration Backpack</button><button data-f="Ice Cleats">Ice Cleats</button><button data-f="Knee Strap">Knee Strap</button><button data-f="Multitool">Multitool</button><button data-f="Neck Gaiter">Neck Gaiter</button><button data-f="Paracord Bracelet">Paracord Bracelet</button><button data-f="Satellite Communicator">Satellite Communicator</button><button data-f="Slip-On Shoes">Slip-On Shoes</button><button data-f="Solar Power Bank">Solar Power Bank</button><button data-f="Sun Hat">Sun Hat</button><button data-f="Survival First Aid Kit">Survival First Aid Kit</button><button data-f="Survival Hiking Stick">Survival Hiking Stick</button><button data-f="Survival Kit">Survival Kit</button><button data-f="Survival Walking Stick">Survival Walking Stick</button><button data-f="Trekking Poles">Trekking Poles</button><button data-f="Urination Device">Urination Device</button><button data-f="Water Shoes">Water Shoes</button><button data-f="Winter Gloves">Winter Gloves</button><button data-f="Women Hiking Boots">Women Hiking Boots</button><button data-f="Women Hiking Sandals">Women Hiking Sandals</button><button data-f="Women Hiking Shoes">Women Hiking Shoes</button><button data-f="Women Trail Shoes">Women Trail Shoes</button><button data-f="Women Winter Boots">Women Winter Boots</button></div>
 <div class="grid" id="products"><article class="product" data-sub="Hiking Shoes" data-name="merrell men&#x27;s moab 3 hiking shoe (walnut/brown)">
 <span class="badge">Hiking Shoes</span>
-<img src="images/hiking-supplied/b098kjvbdd-hero.webp" alt="Studio view of walnut-brown low-cut hiking shoes with mesh panels." loading="lazy" width="640" height="640">
+<img src="images/merrell-men-s-moab-3-hiking-shoe-hiking.webp" alt="Studio view of walnut-brown low-cut hiking shoes with mesh panels." loading="lazy" width="640" height="640">
 <h3>Merrell Men&#x27;s Moab 3 Hiking Shoe (Walnut/Brown)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B098KJVBDD?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-men-s-moab-3-hiking-shoe-hiking.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="merrell men&#x27;s moab 3 mid hiking boot">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b0987t41yx-hero.webp" alt="Studio view of olive-brown mid-height hiking boots with padded collars." loading="lazy" width="640" height="640">
+<img src="images/merrell-men-s-moab-3-mid-hiking.webp" alt="Studio view of olive-brown mid-height hiking boots with padded collars." loading="lazy" width="640" height="640">
 <h3>Merrell Men&#x27;s Moab 3 Mid Hiking Boot</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0987T41YX?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-men-s-moab-3-mid-hiking.html">Details</a></p></article><article class="product" data-sub="Hiking Shoes" data-name="merrell men&#x27;s moab 3 hiking shoe (black night)">
 <span class="badge">Hiking Shoes</span>
-<img src="images/hiking-supplied/b098kws49l-hero.webp" alt="Studio view of black low-cut hiking shoes with reinforced toes." loading="lazy" width="640" height="640">
+<img src="images/merrell-men-s-moab-3-hiking-shoe.webp" alt="Studio view of black low-cut hiking shoes with reinforced toes." loading="lazy" width="640" height="640">
 <h3>Merrell Men&#x27;s Moab 3 Hiking Shoe (Black Night)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B098KWS49L?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-men-s-moab-3-hiking-shoe.html">Details</a></p></article><article class="product" data-sub="Binoculars" data-name="occer 12x25 compact binoculars for adults and kids">
 <span class="badge">Binoculars</span>
-<img src="images/hiking-supplied/b0756bxdtx-hero.webp" alt="Studio view of compact black rubber-coated binoculars." loading="lazy" width="640" height="640">
+<img src="images/occer-12x25-compact-binoculars-adults-kids.webp" alt="Studio view of compact black rubber-coated binoculars." loading="lazy" width="640" height="640">
 <h3>Occer 12x25 Compact Binoculars for Adults and Kids</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0756BXDTX?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/occer-12x25-compact-binoculars-adults-kids.html">Details</a></p></article><article class="product" data-sub="Heated Gloves" data-name="heated gloves for men and women, rechargeable electric ski gloves">
 <span class="badge">Heated Gloves</span>
-<img src="images/hiking-supplied/b0fjbynkmv-hero.webp" alt="Studio view of black insulated winter gloves with gray accents." loading="lazy" width="640" height="640">
+<img src="images/heated-gloves-men-women-rechargeable-electric-ski.webp" alt="Studio view of black insulated winter gloves with gray accents." loading="lazy" width="640" height="640">
 <h3>Heated Gloves for Men and Women, Rechargeable Electric Ski Gloves</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FJBYNKMV?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/heated-gloves-men-women-rechargeable-electric-ski.html">Details</a></p></article><article class="product" data-sub="Trekking Poles" data-name="trailbuddy trekking poles - lightweight 7075 aluminum hiking poles (2pc)">
 <span class="badge">Trekking Poles</span>
-<img src="images/hiking-supplied/b07cc49r4c-hero.webp" alt="Studio view of teal adjustable trekking poles with cork grips." loading="lazy" width="640" height="640">
+<img src="images/trailbuddy-trekking-poles-lightweight-7075-aluminum-hiking.webp" alt="Studio view of teal adjustable trekking poles with cork grips." loading="lazy" width="640" height="640">
 <h3>TrailBuddy Trekking Poles - Lightweight 7075 Aluminum Hiking Poles (2pc)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07CC49R4C?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/trailbuddy-trekking-poles-lightweight-7075-aluminum-hiking.html">Details</a></p></article><article class="product" data-sub="Headlamp" data-name="lhknl headlamp flashlight rechargeable led, white/red light (2-pack)">
 <span class="badge">Headlamp</span>
-<img src="images/hiking-supplied/b08d66hcxw-hero.webp" alt="Studio view of pair of compact black elastic-strap camping headlamps." loading="lazy" width="640" height="640">
+<img src="images/lhknl-headlamp-flashlight-rechargeable-led-white-red.webp" alt="Studio view of pair of compact black elastic-strap camping headlamps." loading="lazy" width="640" height="640">
 <h3>LHKNL Headlamp Flashlight Rechargeable LED, White/Red Light (2-Pack)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08D66HCXW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lhknl-headlamp-flashlight-rechargeable-led-white-red.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="mens merino wool crew socks, thermal warm socks for winter, work, hiking, running (3 pairs)">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b07f3fftmk-hero.webp" alt="Studio view of gray, navy and charcoal knit hiking crew socks." loading="lazy" width="640" height="640">
+<img src="images/mens-merino-wool-crew-socks-thermal-warm.webp" alt="Studio view of gray, navy and charcoal knit hiking crew socks." loading="lazy" width="640" height="640">
 <h3>Mens Merino Wool Crew Socks, Thermal Warm Socks for Winter, Work, Hiking, Running (3 Pairs)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07F3FFTMK?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mens-merino-wool-crew-socks-thermal-warm.html">Details</a></p></article><article class="product" data-sub="Multitool" data-name="multitool carabiner with pocket knife, bottle opener, 6-in-1 locking carabiner">
 <span class="badge">Multitool</span>
-<img src="images/hiking-supplied/b09ycnty8b-hero.webp" alt="Studio view of closed stainless-steel carabiner utility multitool." loading="lazy" width="640" height="640">
+<img src="images/multitool-carabiner-pocket-knife-bottle-opener-6.webp" alt="Studio view of closed stainless-steel carabiner utility multitool." loading="lazy" width="640" height="640">
 <h3>Multitool Carabiner with Pocket Knife, Bottle Opener, 6-in-1 Locking Carabiner</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09YCNTY8B?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/multitool-carabiner-pocket-knife-bottle-opener-6.html">Details</a></p></article><article class="product" data-sub="First Aid Kit" data-name="mini first aid kit - 150 piece small waterproof eva hard shell case">
 <span class="badge">First Aid Kit</span>
-<img src="images/hiking-supplied/b0db794bkq-hero.webp" alt="Studio view of compact red hard-shell first aid case and wrapped supplies." loading="lazy" width="640" height="640">
+<img src="images/mini-first-aid-kit-150-piece-small.webp" alt="Studio view of compact red hard-shell first aid case and wrapped supplies." loading="lazy" width="640" height="640">
 <h3>Mini First Aid Kit - 150 Piece Small Waterproof EVA Hard Shell Case</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0DB794BKQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mini-first-aid-kit-150-piece-small.html">Details</a></p></article><article class="product" data-sub="Hydration Backpack" data-name="lightweight hydration backpack, running backpack with 2l water bladder (12l)">
 <span class="badge">Hydration Backpack</span>
-<img src="images/hiking-supplied/b09tr9lpkn-hero.webp" alt="Studio view of teal hydration hiking backpack with drinking bladder." loading="lazy" width="640" height="640">
+<img src="images/lightweight-hydration-backpack-running-backpack-2l-water.webp" alt="Studio view of teal hydration hiking backpack with drinking bladder." loading="lazy" width="640" height="640">
 <h3>Lightweight Hydration Backpack, Running Backpack with 2L Water Bladder (12L)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09TR9LPKN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lightweight-hydration-backpack-running-backpack-2l-water.html">Details</a></p></article><article class="product" data-sub="Solar Power Bank" data-name="blavor solar power bank 10,000mah portable wireless charger, 20w usb-c">
 <span class="badge">Solar Power Bank</span>
-<img src="images/hiking-supplied/b07fdxdb3w-hero.webp" alt="Studio view of portable black solar charging power bank." loading="lazy" width="640" height="640">
+<img src="images/blavor-solar-power-bank-10-000mah-portable.webp" alt="Studio view of portable black solar charging power bank." loading="lazy" width="640" height="640">
 <h3>BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger, 20W USB-C</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07FDXDB3W?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/blavor-solar-power-bank-10-000mah-portable.html">Details</a></p></article><article class="product" data-sub="Folding Chair" data-name="onetigris tigerblade camping chair, lightweight folding backpacking hiking chair">
 <span class="badge">Folding Chair</span>
-<img src="images/hiking-supplied/b0cqjr8nlw-hero.webp" alt="Studio view of charcoal lightweight folding backpacking chair." loading="lazy" width="640" height="640">
+<img src="images/onetigris-tigerblade-camping-chair-lightweight-folding-backpacki.webp" alt="Studio view of charcoal lightweight folding backpacking chair." loading="lazy" width="640" height="640">
 <h3>ONETIGRIS Tigerblade Camping Chair, Lightweight Folding Backpacking Hiking Chair</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CQJR8NLW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/onetigris-tigerblade-camping-chair-lightweight-folding-backpacki.html">Details</a></p></article><article class="product" data-sub="Sun Hat" data-name="home prefer outdoor upf50+ mesh sun hat, wide brim fishing hat with neck flap">
 <span class="badge">Sun Hat</span>
-<img src="images/hiking-supplied/b07cq5s1rb-hero.webp" alt="Studio view of khaki wide-brim hiking sun hat with neck flap." loading="lazy" width="640" height="640">
+<img src="images/home-prefer-outdoor-upf50-mesh-sun-hat.webp" alt="Studio view of khaki wide-brim hiking sun hat with neck flap." loading="lazy" width="640" height="640">
 <h3>Home Prefer Outdoor UPF50+ Mesh Sun Hat, Wide Brim Fishing Hat with Neck Flap</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07CQ5S1RB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/home-prefer-outdoor-upf50-mesh-sun-hat.html">Details</a></p></article><article class="product" data-sub="Body Wipes" data-name="alcala deodorizing body wipes, individual shower wipes (30 pack)">
 <span class="badge">Body Wipes</span>
-<img src="images/hiking-supplied/b01l2mejmy-hero.webp" alt="Studio view of teal and white individually wrapped body wipes." loading="lazy" width="640" height="640">
+<img src="images/alcala-deodorizing-body-wipes-individual-shower-wipes.webp" alt="Studio view of teal and white individually wrapped body wipes." loading="lazy" width="640" height="640">
 <h3>Alcala Deodorizing Body Wipes, Individual Shower Wipes (30 Pack)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01L2MEJMY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/alcala-deodorizing-body-wipes-individual-shower-wipes.html">Details</a></p></article><article class="product" data-sub="Survival First Aid Kit" data-name="surviveware comprehensive premium survival first aid kit">
 <span class="badge">Survival First Aid Kit</span>
-<img src="images/hiking-supplied/b07cq8jvc7-hero.webp" alt="Studio view of red and black outdoor first aid organizer and wrapped supplies." loading="lazy" width="640" height="640">
+<img src="images/surviveware-comprehensive-premium-survival-first-aid-kit.webp" alt="Studio view of red and black outdoor first aid organizer and wrapped supplies." loading="lazy" width="640" height="640">
 <h3>Surviveware Comprehensive Premium Survival First Aid Kit</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07CQ8JVC7?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/surviveware-comprehensive-premium-survival-first-aid-kit.html">Details</a></p></article><article class="product" data-sub="Heated Mittens" data-name="snow deer heated ski mittens, electric mitts gloves, rechargeable battery heated">
 <span class="badge">Heated Mittens</span>
-<img src="images/hiking-supplied/b09j4w9z1c-hero.webp" alt="Studio view of black insulated ski mittens with gray cuffs." loading="lazy" width="640" height="640">
+<img src="images/snow-deer-heated-ski-mittens-electric-mitts.webp" alt="Studio view of black insulated ski mittens with gray cuffs." loading="lazy" width="640" height="640">
 <h3>SNOW DEER Heated Ski Mittens, Electric Mitts Gloves, Rechargeable Battery Heated</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09J4W9Z1C?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/snow-deer-heated-ski-mittens-electric-mitts.html">Details</a></p></article><article class="product" data-sub="Survival Walking Stick" data-name="15-in-1 tactical survival walking stick &amp; hiking staff, heavy-duty collapsible multitool">
 <span class="badge">Survival Walking Stick</span>
-<img src="images/hiking-supplied/b0c86s9z91-hero.webp" alt="Studio view of charcoal hiking walking staff with wrist strap." loading="lazy" width="640" height="640">
+<img src="images/15-1-tactical-survival-walking-stick-hiking.webp" alt="Studio view of charcoal hiking walking staff with wrist strap." loading="lazy" width="640" height="640">
 <h3>15-in-1 Tactical Survival Walking Stick &amp; Hiking Staff, Heavy-Duty Collapsible Multitool</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0C86S9Z91?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/15-1-tactical-survival-walking-stick-hiking.html">Details</a></p></article><article class="product" data-sub="Paracord Bracelet" data-name="atomic bear paracord bracelet 2 pack, adjustable, fire starter, loud whistle">
 <span class="badge">Paracord Bracelet</span>
-<img src="images/hiking-supplied/b01m31r8b6-hero.webp" alt="Studio view of olive and black braided paracord wristbands." loading="lazy" width="640" height="640">
+<img src="images/atomic-bear-paracord-bracelet-2-pack-adjustable.webp" alt="Studio view of olive and black braided paracord wristbands." loading="lazy" width="640" height="640">
 <h3>Atomic Bear Paracord Bracelet 2 Pack, Adjustable, Fire Starter, Loud Whistle</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01M31R8B6?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/atomic-bear-paracord-bracelet-2-pack-adjustable.html">Details</a></p></article><article class="product" data-sub="Headlamp" data-name="headlamp rechargeable 2pcs, 230 degree wide beam head lamp led with motion sensor">
 <span class="badge">Headlamp</span>
-<img src="images/hiking-supplied/b0b4kk73nb-hero.webp" alt="Studio view of black wide-beam elastic headlamp bands." loading="lazy" width="640" height="640">
+<img src="images/headlamp-rechargeable-2pcs-230-degree-wide-beam.webp" alt="Studio view of black wide-beam elastic headlamp bands." loading="lazy" width="640" height="640">
 <h3>Headlamp Rechargeable 2PCS, 230 Degree Wide Beam Head Lamp LED with Motion Sensor</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0B4KK73NB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/headlamp-rechargeable-2pcs-230-degree-wide-beam.html">Details</a></p></article><article class="product" data-sub="Trekking Poles" data-name="trekology trek-z hiking trekking poles, walking stick 2pc, foldable collapsible adjustable">
 <span class="badge">Trekking Poles</span>
-<img src="images/hiking-supplied/b0f5q8qjm3-hero.webp" alt="Studio view of navy foldable trekking poles with foam handles." loading="lazy" width="640" height="640">
+<img src="images/trekology-trek-z-hiking-trekking-poles-walking.webp" alt="Studio view of navy foldable trekking poles with foam handles." loading="lazy" width="640" height="640">
 <h3>Trekology Trek-Z Hiking Trekking Poles, Walking Stick 2pc, Foldable Collapsible Adjustable</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0F5Q8QJM3?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/trekology-trek-z-hiking-trekking-poles-walking.html">Details</a></p></article><article class="product" data-sub="Heated Vest" data-name="heated vest for men with battery pack included, lightweight fleece vest">
 <span class="badge">Heated Vest</span>
-<img src="images/hiking-supplied/b0fd9z4ny9-hero.webp" alt="Studio view of charcoal sleeveless zippered fleece hiking vest." loading="lazy" width="640" height="640">
+<img src="images/heated-vest-men-battery-pack-included-lightweight.webp" alt="Studio view of charcoal sleeveless zippered fleece hiking vest." loading="lazy" width="640" height="640">
 <h3>Heated Vest for Men with Battery Pack Included, Lightweight Fleece Vest</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FD9Z4NY9?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/heated-vest-men-battery-pack-included-lightweight.html">Details</a></p></article><article class="product" data-sub="Trekking Poles" data-name="premium foldable hiking poles by usa brand, adjustable lightweight trekking poles">
 <span class="badge">Trekking Poles</span>
-<img src="images/hiking-supplied/b0d853fknd-hero.webp" alt="Studio view of burgundy adjustable foldable trekking poles." loading="lazy" width="640" height="640">
+<img src="images/premium-foldable-hiking-poles-usa-brand-adjustable.webp" alt="Studio view of burgundy adjustable foldable trekking poles." loading="lazy" width="640" height="640">
 <h3>Premium Foldable Hiking Poles by USA Brand, Adjustable Lightweight Trekking Poles</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D853FKND?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/premium-foldable-hiking-poles-usa-brand-adjustable.html">Details</a></p></article><article class="product" data-sub="Ice Cleats" data-name="cimkiz crampons ice cleats traction snow grips, 19 stainless steel spikes">
 <span class="badge">Ice Cleats</span>
-<img src="images/hiking-supplied/b07h4h7mkr-hero.webp" alt="Studio view of black stretch-on hiking ice traction cleats." loading="lazy" width="640" height="640">
+<img src="images/cimkiz-crampons-ice-cleats-traction-snow-grips.webp" alt="Studio view of black stretch-on hiking ice traction cleats." loading="lazy" width="640" height="640">
 <h3>Cimkiz Crampons Ice Cleats Traction Snow Grips, 19 Stainless Steel Spikes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07H4H7MKR?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/cimkiz-crampons-ice-cleats-traction-snow-grips.html">Details</a></p></article><article class="product" data-sub="Satellite Communicator" data-name="garmin inreach mini 2, satellite communicator, orange">
 <span class="badge">Satellite Communicator</span>
-<img src="images/hiking-supplied/b09pskg7c3-hero.webp" alt="Studio view of orange handheld satellite communicator illustration." loading="lazy" width="640" height="640">
+<img src="images/garmin-inreach-mini-2-satellite-communicator-orange.webp" alt="Studio view of orange handheld satellite communicator illustration." loading="lazy" width="640" height="640">
 <h3>Garmin inReach Mini 2, Satellite Communicator, Orange</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09PSKG7C3?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/garmin-inreach-mini-2-satellite-communicator-orange.html">Details</a></p></article><article class="product" data-sub="Trekking Poles" data-name="cascade mountain tech lightweight aircraft-grade aluminum trekking poles">
 <span class="badge">Trekking Poles</span>
-<img src="images/hiking-supplied/b01l2hypnw-hero.webp" alt="Studio view of bronze aluminum trekking poles with black foam grips." loading="lazy" width="640" height="640">
+<img src="images/cascade-mountain-tech-lightweight-aircraft-grade-aluminum.webp" alt="Studio view of bronze aluminum trekking poles with black foam grips." loading="lazy" width="640" height="640">
 <h3>Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01L2HYPNW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/cascade-mountain-tech-lightweight-aircraft-grade-aluminum.html">Details</a></p></article><article class="product" data-sub="Bear Bell" data-name="coghlan&#x27;s magnetic bear bell with silencer, hiking safety gear">
 <span class="badge">Bear Bell</span>
-<img src="images/hiking-supplied/b000e3fnaa-hero.webp" alt="Studio view of small brass hiking bell with red fabric loop." loading="lazy" width="640" height="640">
+<img src="images/coghlan-s-magnetic-bear-bell-silencer-hiking.webp" alt="Studio view of small brass hiking bell with red fabric loop." loading="lazy" width="640" height="640">
 <h3>Coghlan&#x27;s Magnetic Bear Bell with Silencer, Hiking Safety Gear</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B000E3FNAA?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/coghlan-s-magnetic-bear-bell-silencer-hiking.html">Details</a></p></article><article class="product" data-sub="Winter Gloves" data-name="simari winter gloves, cold weather thermal touch screen glove liners">
 <span class="badge">Winter Gloves</span>
-<img src="images/hiking-supplied/b07wrb9n3j-hero.webp" alt="Studio view of slim charcoal thermal winter glove liners." loading="lazy" width="640" height="640">
+<img src="images/simari-winter-gloves-cold-weather-thermal-touch.webp" alt="Studio view of slim charcoal thermal winter glove liners." loading="lazy" width="640" height="640">
 <h3>SIMARI Winter Gloves, Cold Weather Thermal Touch Screen Glove Liners</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07WRB9N3J?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/simari-winter-gloves-cold-weather-thermal-touch.html">Details</a></p></article><article class="product" data-sub="Headbands" data-name="yonuf 6 pack headbands for women, boho wide head bands &amp; hair accessories">
 <span class="badge">Headbands</span>
-<img src="images/hiking-supplied/b096kwfv2k-hero.webp" alt="Studio view of wide patterned fabric hiking headbands." loading="lazy" width="640" height="640">
+<img src="images/yonuf-6-pack-headbands-women-boho-wide.webp" alt="Studio view of wide patterned fabric hiking headbands." loading="lazy" width="640" height="640">
 <h3>YONUF 6 Pack Headbands for Women, Boho Wide Head Bands &amp; Hair Accessories</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B096KWFV2K?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/yonuf-6-pack-headbands-women-boho-wide.html">Details</a></p></article><article class="product" data-sub="Urination Device" data-name="lewis n. clark ellapee female urination device">
 <span class="badge">Urination Device</span>
-<img src="images/hiking-supplied/b08wrg2jwb-hero.webp" alt="Studio view of lavender portable travel urination funnel with pouch." loading="lazy" width="640" height="640">
+<img src="images/lewis-n-clark-ellapee-female-urination-device.webp" alt="Studio view of lavender portable travel urination funnel with pouch." loading="lazy" width="640" height="640">
 <h3>Lewis N. Clark EllaPee Female Urination Device</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08WRG2JWB?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/lewis-n-clark-ellapee-female-urination-device.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="mqelong merino wool socks for women, hiking thermal winter thick warm cozy boot socks">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b0cj2wpmcq-hero.webp" alt="Studio view of plum, rose and oatmeal thick hiking socks." loading="lazy" width="640" height="640">
+<img src="images/mqelong-merino-wool-socks-women-hiking-thermal.webp" alt="Studio view of plum, rose and oatmeal thick hiking socks." loading="lazy" width="640" height="640">
 <h3>MQELONG Merino Wool Socks for Women, Hiking Thermal Winter Thick Warm Cozy Boot Socks</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CJ2WPMCQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mqelong-merino-wool-socks-women-hiking-thermal.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="sandsuced merino wool hiking warm socks, thermal winter cozy crew with cushioned sole">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b0ffn14tq2-hero.webp" alt="Studio view of green, oatmeal and charcoal cushioned hiking crew socks." loading="lazy" width="640" height="640">
+<img src="images/sandsuced-merino-wool-hiking-warm-socks-thermal.webp" alt="Studio view of green, oatmeal and charcoal cushioned hiking crew socks." loading="lazy" width="640" height="640">
 <h3>Sandsuced Merino Wool Hiking Warm Socks, Thermal Winter Cozy Crew with Cushioned Sole</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FFN14TQ2?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/sandsuced-merino-wool-hiking-warm-socks-thermal.html">Details</a></p></article><article class="product" data-sub="Neck Gaiter" data-name="carhartt force all-season neck gaiter">
 <span class="badge">Neck Gaiter</span>
-<img src="images/hiking-supplied/b0cr5jpyt6-hero.webp" alt="Studio view of charcoal tubular fabric neck gaiter." loading="lazy" width="640" height="640">
+<img src="images/carhartt-force-all-season-neck-gaiter.webp" alt="Studio view of charcoal tubular fabric neck gaiter." loading="lazy" width="640" height="640">
 <h3>Carhartt Force All-Season Neck Gaiter</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CR5JPYT6?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/carhartt-force-all-season-neck-gaiter.html">Details</a></p></article><article class="product" data-sub="Hand Warmers" data-name="pocket size rechargeable hand warmers 2 pack, instant heating">
 <span class="badge">Hand Warmers</span>
-<img src="images/hiking-supplied/b0hf4h88cy-hero.webp" alt="Studio view of sage-green pocket hand warmers." loading="lazy" width="640" height="640">
+<img src="images/pocket-size-rechargeable-hand-warmers-2-pack.webp" alt="Studio view of sage-green pocket hand warmers." loading="lazy" width="640" height="640">
 <h3>Pocket Size Rechargeable Hand Warmers 2 Pack, Instant Heating</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0HF4H88CY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/pocket-size-rechargeable-hand-warmers-2-pack.html">Details</a></p></article><article class="product" data-sub="Knee Strap" data-name="bodyprox patella tendon knee strap 2 pack, knee pain relief support brace">
 <span class="badge">Knee Strap</span>
-<img src="images/hiking-supplied/b07dlfp8q5-hero.webp" alt="Studio view of black padded knee support straps." loading="lazy" width="640" height="640">
+<img src="images/bodyprox-patella-tendon-knee-strap-2-pack.webp" alt="Studio view of black padded knee support straps." loading="lazy" width="640" height="640">
 <h3>Bodyprox Patella Tendon Knee Strap 2 Pack, Knee Pain Relief Support Brace</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07DLFP8Q5?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/bodyprox-patella-tendon-knee-strap-2-pack.html">Details</a></p></article><article class="product" data-sub="Hiking Pants" data-name="feoya hiking pants women, quick-drying cargo pants baggy barrel travel pants">
 <span class="badge">Hiking Pants</span>
-<img src="images/hiking-supplied/b0h1wztdz2-hero.webp" alt="Studio view of olive barrel-leg hiking cargo pants." loading="lazy" width="640" height="640">
+<img src="images/feoya-hiking-pants-women-quick-drying-cargo.webp" alt="Studio view of olive barrel-leg hiking cargo pants." loading="lazy" width="640" height="640">
 <h3>FEOYA Hiking Pants Women, Quick-drying Cargo Pants Baggy Barrel Travel Pants</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0H1WZTDZ2?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/feoya-hiking-pants-women-quick-drying-cargo.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="niorasen merino wool socks for men &amp; women, thermal winter crew warm socks">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b0d6rt162m-hero.webp" alt="Studio view of slate blue, gray and rust thermal hiking crew socks." loading="lazy" width="640" height="640">
+<img src="images/niorasen-merino-wool-socks-men-women-thermal.webp" alt="Studio view of slate blue, gray and rust thermal hiking crew socks." loading="lazy" width="640" height="640">
 <h3>Niorasen Merino Wool Socks for Men &amp; Women, Thermal Winter Crew Warm Socks</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D6RT162M?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/niorasen-merino-wool-socks-men-women-thermal.html">Details</a></p></article><article class="product" data-sub="Trekking Poles" data-name="thefitlife telescopic trekking poles for hiking, anti-shock nordic walking sticks">
 <span class="badge">Trekking Poles</span>
-<img src="images/hiking-supplied/b01n57g27j-hero.webp" alt="Studio view of silver and cobalt telescopic hiking poles." loading="lazy" width="640" height="640">
+<img src="images/thefitlife-telescopic-trekking-poles-hiking-anti-shock.webp" alt="Studio view of silver and cobalt telescopic hiking poles." loading="lazy" width="640" height="640">
 <h3>TheFitLife Telescopic Trekking Poles for Hiking, Anti-Shock Nordic Walking Sticks</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01N57G27J?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/thefitlife-telescopic-trekking-poles-hiking-anti-shock.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="columbia men&#x27;s transverse waterproof hiking boot">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b0f9lpbdff-hero.webp" alt="Studio view of dark taupe mid-height hiking boots with black toe guards." loading="lazy" width="640" height="640">
+<img src="images/columbia-men-s-transverse-waterproof-hiking-boot.webp" alt="Studio view of dark taupe mid-height hiking boots with black toe guards." loading="lazy" width="640" height="640">
 <h3>Columbia Men&#x27;s Transverse Waterproof Hiking Boot</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0F9LPBDFF?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/columbia-men-s-transverse-waterproof-hiking-boot.html">Details</a></p></article><article class="product" data-sub="Survival Kit" data-name="survival kit, 262pcs survival gear and supplies with first aid kit pouch and crossbody bag">
 <span class="badge">Survival Kit</span>
-<img src="images/hiking-supplied/b0d4765kkt-hero.webp" alt="Studio view of olive emergency preparedness bag and outdoor supplies." loading="lazy" width="640" height="640">
+<img src="images/survival-kit-262pcs-survival-gear-supplies-first.webp" alt="Studio view of olive emergency preparedness bag and outdoor supplies." loading="lazy" width="640" height="640">
 <h3>Survival Kit, 262Pcs Survival Gear and Supplies with First Aid Kit Pouch and Crossbody Bag</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D4765KKT?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/survival-kit-262pcs-survival-gear-supplies-first.html">Details</a></p></article><article class="product" data-sub="Beanie" data-name="carhartt men&#x27;s iconic a18 watch cap beanie">
 <span class="badge">Beanie</span>
-<img src="images/hiking-supplied/b002g9udyg-hero.webp" alt="Studio view of dark olive rib-knit cuffed hiking beanie." loading="lazy" width="640" height="640">
+<img src="images/carhartt-men-s-iconic-a18-watch-cap.webp" alt="Studio view of dark olive rib-knit cuffed hiking beanie." loading="lazy" width="640" height="640">
 <h3>Carhartt Men&#x27;s Iconic A18 Watch Cap Beanie</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B002G9UDYG?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/carhartt-men-s-iconic-a18-watch-cap.html">Details</a></p></article><article class="product" data-sub="Survival Hiking Stick" data-name="rhino usa survival hiking stick multi-tool, collapsible walking staff">
 <span class="badge">Survival Hiking Stick</span>
-<img src="images/hiking-supplied/b0f29w5kdd-hero.webp" alt="Studio view of tan hiking walking staff with black foam grip." loading="lazy" width="640" height="640">
+<img src="images/rhino-usa-survival-hiking-stick-multi-tool.webp" alt="Studio view of tan hiking walking staff with black foam grip." loading="lazy" width="640" height="640">
 <h3>Rhino USA Survival Hiking Stick Multi-Tool, Collapsible Walking Staff</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0F29W5KDD?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/rhino-usa-survival-hiking-stick-multi-tool.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="moggei 5 pairs womens merino wool socks, hiking warm winter thick thermal crew">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b0dmzm4616-hero.webp" alt="Studio view of pastel autumn-colored thick hiking crew socks." loading="lazy" width="640" height="640">
+<img src="images/moggei-5-pairs-womens-merino-wool-socks.webp" alt="Studio view of pastel autumn-colored thick hiking crew socks." loading="lazy" width="640" height="640">
 <h3>MOGGEI 5 Pairs Womens Merino Wool Socks, Hiking Warm Winter Thick Thermal Crew</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0DMZM4616?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/moggei-5-pairs-womens-merino-wool-socks.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="columbia men&#x27;s newton ridge plus ii waterproof hiking boot">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b0b1rlbg9b-hero.webp" alt="Studio view of brown mid-height hiking boots with contrasting laces." loading="lazy" width="640" height="640">
+<img src="images/columbia-men-s-newton-ridge-plus-ii.webp" alt="Studio view of brown mid-height hiking boots with contrasting laces." loading="lazy" width="640" height="640">
 <h3>Columbia Men&#x27;s Newton Ridge Plus II Waterproof Hiking Boot</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0B1RLBG9B?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/columbia-men-s-newton-ridge-plus-ii.html">Details</a></p></article><article class="product" data-sub="Hiking Book" data-name="a fabulous thru-hike: 3,100 miles on the continental divide trail (paperback)">
 <span class="badge">Hiking Book</span>
-<img src="images/hiking-supplied/1680518291-hero.webp" alt="Studio view of imaginary hiking memoir with a mountain landscape cover." loading="lazy" width="640" height="640">
+<img src="images/fabulous-thru-hike-3-100-miles-continental.webp" alt="Studio view of imaginary hiking memoir with a mountain landscape cover." loading="lazy" width="640" height="640">
 <h3>A Fabulous Thru-Hike: 3,100 Miles on the Continental Divide Trail (Paperback)</h3>
 <p><a class="button" href="https://www.amazon.com/dp/1680518291?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/fabulous-thru-hike-3-100-miles-continental.html">Details</a></p></article><article class="product" data-sub="Hiking Pants" data-name="copyleaf womens cargo pants, parachute hiking pants baggy">
 <span class="badge">Hiking Pants</span>
-<img src="images/hiking-supplied/b0d948zm35-hero.webp" alt="Studio view of sand-colored parachute hiking cargo pants." loading="lazy" width="640" height="640">
+<img src="images/copyleaf-womens-cargo-pants-parachute-hiking-pants.webp" alt="Studio view of sand-colored parachute hiking cargo pants." loading="lazy" width="640" height="640">
 <h3>COPYLEAF Womens Cargo Pants, Parachute Hiking Pants Baggy</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D948ZM35?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/copyleaf-womens-cargo-pants-parachute-hiking-pants.html">Details</a></p></article><article class="product" data-sub="Fun Hiking Socks" data-name="outdoor gifts for women - hiking fun socks, i&#x27;d rather be hiking">
 <span class="badge">Fun Hiking Socks</span>
-<img src="images/hiking-supplied/b0h87whmnp-hero.webp" alt="Studio view of cream and moss-green hiking novelty socks with pine motifs." loading="lazy" width="640" height="640">
+<img src="images/outdoor-gifts-women-hiking-fun-socks-i.webp" alt="Studio view of cream and moss-green hiking novelty socks with pine motifs." loading="lazy" width="640" height="640">
 <h3>Outdoor Gifts For Women - Hiking Fun Socks, I&#x27;d Rather Be Hiking</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0H87WHMNP?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/outdoor-gifts-women-hiking-fun-socks-i.html">Details</a></p></article><article class="product" data-sub="Fun Hiking Socks" data-name="outdoors socks hiking camping gift, i&#x27;d rather be in the mountains">
 <span class="badge">Fun Hiking Socks</span>
-<img src="images/hiking-supplied/b09twzp8cq-hero.webp" alt="Studio view of navy novelty hiking socks with mountain graphics." loading="lazy" width="640" height="640">
+<img src="images/outdoors-socks-hiking-camping-gift-i-d.webp" alt="Studio view of navy novelty hiking socks with mountain graphics." loading="lazy" width="640" height="640">
 <h3>Outdoors Socks Hiking Camping Gift, I&#x27;d Rather Be In The Mountains</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09TWZP8CQ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/outdoors-socks-hiking-camping-gift-i-d.html">Details</a></p></article><article class="product" data-sub="Hiking Socks" data-name="mirmaru men&#x27;s 5 pairs multi performance outdoor sports hiking trekking crew socks">
 <span class="badge">Hiking Socks</span>
-<img src="images/hiking-supplied/b01innv9d2-hero.webp" alt="Studio view of charcoal performance hiking socks with colorful stripes." loading="lazy" width="640" height="640">
+<img src="images/mirmaru-men-s-5-pairs-multi-performance.webp" alt="Studio view of charcoal performance hiking socks with colorful stripes." loading="lazy" width="640" height="640">
 <h3>MIRMARU Men&#x27;s 5 Pairs Multi Performance Outdoor Sports Hiking Trekking Crew Socks</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B01INNV9D2?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/mirmaru-men-s-5-pairs-multi-performance.html">Details</a></p></article><article class="product" data-sub="Hiking Shoes" data-name="shulook men&#x27;s waterproof hiking shoes">
 <span class="badge">Hiking Shoes</span>
-<img src="images/hiking-supplied/b09cpxsbw8-hero.webp" alt="Studio view of dark graphite low-cut trail hiking shoes." loading="lazy" width="640" height="640">
+<img src="images/shulook-men-s-waterproof-hiking-shoes.webp" alt="Studio view of dark graphite low-cut trail hiking shoes." loading="lazy" width="640" height="640">
 <h3>SHULOOK Men&#x27;s Waterproof Hiking Shoes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09CPXSBW8?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/shulook-men-s-waterproof-hiking-shoes.html">Details</a></p></article><article class="product" data-sub="Slip-On Shoes" data-name="merrell men&#x27;s jungle leather slip-on shoe">
 <span class="badge">Slip-On Shoes</span>
-<img src="images/hiking-supplied/b006pfqxuu-hero.webp" alt="Studio view of dark brown slip-on outdoor walking shoes." loading="lazy" width="640" height="640">
+<img src="images/merrell-men-s-jungle-leather-slip-shoe.webp" alt="Studio view of dark brown slip-on outdoor walking shoes." loading="lazy" width="640" height="640">
 <h3>Merrell Men&#x27;s Jungle Leather Slip-On Shoe</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B006PFQXUU?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-men-s-jungle-leather-slip-shoe.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="nortiv 8 men&#x27;s ankle high waterproof hiking boots">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b08ppbjmyy-hero.webp" alt="Studio view of charcoal and tan ankle-high hiking boots." loading="lazy" width="640" height="640">
+<img src="images/nortiv-8-men-s-ankle-high-waterproof.webp" alt="Studio view of charcoal and tan ankle-high hiking boots." loading="lazy" width="640" height="640">
 <h3>NORTIV 8 Men&#x27;s Ankle High Waterproof Hiking Boots</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B08PPBJMYY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/nortiv-8-men-s-ankle-high-waterproof.html">Details</a></p></article><article class="product" data-sub="Hiking Shoes" data-name="adidas mens terrex rockadia hiking shoe sneakers, grey">
 <span class="badge">Hiking Shoes</span>
-<img src="images/hiking-supplied/b0fwryjwrz-hero.webp" alt="Studio view of light gray mesh trail sneakers with blue accents." loading="lazy" width="640" height="640">
+<img src="images/adidas-mens-terrex-rockadia-hiking-shoe-sneakers.webp" alt="Studio view of light gray mesh trail sneakers with blue accents." loading="lazy" width="640" height="640">
 <h3>adidas Mens Terrex Rockadia Hiking Shoe Sneakers, Grey</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0FWRYJWRZ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/adidas-mens-terrex-rockadia-hiking-shoe-sneakers.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="men&#x27;s waterproof hiking boots, non-slip lightweight mid top ankle boot">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b09l47w128-hero.webp" alt="Studio view of black mid-top hiking boots with orange lace accents." loading="lazy" width="640" height="640">
+<img src="images/men-s-waterproof-hiking-boots-non-slip.webp" alt="Studio view of black mid-top hiking boots with orange lace accents." loading="lazy" width="640" height="640">
 <h3>Men&#x27;s Waterproof Hiking Boots, Non-Slip Lightweight Mid Top Ankle Boot</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09L47W128?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/men-s-waterproof-hiking-boots-non-slip.html">Details</a></p></article><article class="product" data-sub="Hiking Boots" data-name="columbia men&#x27;s crestwood hiking boots">
 <span class="badge">Hiking Boots</span>
-<img src="images/hiking-supplied/b0787kf31m-hero.webp" alt="Studio view of olive-gray hiking boots with tan mesh panels." loading="lazy" width="640" height="640">
+<img src="images/columbia-men-s-crestwood-hiking-boots.webp" alt="Studio view of olive-gray hiking boots with tan mesh panels." loading="lazy" width="640" height="640">
 <h3>Columbia Men&#x27;s Crestwood Hiking Boots</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0787KF31M?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/columbia-men-s-crestwood-hiking-boots.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="merrell women&#x27;s moab 3 hiking shoes">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b098kk3jj6-hero.webp" alt="Studio view of stone gray low-cut women’s hiking shoes with sage accents." loading="lazy" width="640" height="640">
+<img src="images/merrell-women-s-moab-3-hiking-shoes.webp" alt="Studio view of stone gray low-cut women’s hiking shoes with sage accents." loading="lazy" width="640" height="640">
 <h3>Merrell Women&#x27;s Moab 3 Hiking Shoes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B098KK3JJ6?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-women-s-moab-3-hiking-shoes.html">Details</a></p></article><article class="product" data-sub="Women Hiking Boots" data-name="anjoufemme outdoor hiking boots for women, waterproof ankle snow winter boots">
 <span class="badge">Women Hiking Boots</span>
-<img src="images/hiking-supplied/b0928nplc6-hero.webp" alt="Studio view of taupe ankle snow hiking boots with insulated collars." loading="lazy" width="640" height="640">
+<img src="images/anjoufemme-outdoor-hiking-boots-women-waterproof-ankle.webp" alt="Studio view of taupe ankle snow hiking boots with insulated collars." loading="lazy" width="640" height="640">
 <h3>ANJOUFEMME Outdoor Hiking Boots for Women, Waterproof Ankle Snow Winter Boots</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0928NPLC6?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/anjoufemme-outdoor-hiking-boots-women-waterproof-ankle.html">Details</a></p></article><article class="product" data-sub="Women Hiking Boots" data-name="anjoufemme women&#x27;s waterproof hiking boots, lightweight non-slip outdoor">
 <span class="badge">Women Hiking Boots</span>
-<img src="images/hiking-supplied/b0g6jznwxn-hero.webp" alt="Studio view of muted blue mid-height trail hiking boots." loading="lazy" width="640" height="640">
+<img src="images/anjoufemme-women-s-waterproof-hiking-boots-lightweight.webp" alt="Studio view of muted blue mid-height trail hiking boots." loading="lazy" width="640" height="640">
 <h3>ANJOUFEMME Women&#x27;s Waterproof Hiking Boots, Lightweight Non-Slip Outdoor</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0G6JZNWXN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/anjoufemme-women-s-waterproof-hiking-boots-lightweight.html">Details</a></p></article><article class="product" data-sub="Women Trail Shoes" data-name="joomra women&#x27;s trail running barefoot shoes, zero drop minimalist sneakers">
 <span class="badge">Women Trail Shoes</span>
-<img src="images/hiking-supplied/b07kpyxyvy-hero.webp" alt="Studio view of black minimalist trail sneakers with wide toe boxes." loading="lazy" width="640" height="640">
+<img src="images/joomra-women-s-trail-running-barefoot-shoes.webp" alt="Studio view of black minimalist trail sneakers with wide toe boxes." loading="lazy" width="640" height="640">
 <h3>Joomra Women&#x27;s Trail Running Barefoot Shoes, Zero Drop Minimalist Sneakers</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B07KPYXYVY?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/joomra-women-s-trail-running-barefoot-shoes.html">Details</a></p></article><article class="product" data-sub="Water Shoes" data-name="ubfen water shoes for men and women, swim quick dry hiking barefoot style">
 <span class="badge">Water Shoes</span>
-<img src="images/hiking-supplied/b0ctgt7p3x-hero.webp" alt="Studio view of dark turquoise mesh water shoes." loading="lazy" width="640" height="640">
+<img src="images/ubfen-water-shoes-men-women-swim-quick.webp" alt="Studio view of dark turquoise mesh water shoes." loading="lazy" width="640" height="640">
 <h3>UBFEN Water Shoes for Men and Women, Swim Quick Dry Hiking Barefoot Style</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CTGT7P3X?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/ubfen-water-shoes-men-women-swim-quick.html">Details</a></p></article><article class="product" data-sub="Women Hiking Boots" data-name="columbia women&#x27;s newton ridge plus waterproof amped hiking boot">
 <span class="badge">Women Hiking Boots</span>
-<img src="images/hiking-supplied/b0clw3r3sg-hero.webp" alt="Studio view of light tan mid-height women’s hiking boots with lavender lace accents." loading="lazy" width="640" height="640">
+<img src="images/columbia-women-s-newton-ridge-plus-waterproof.webp" alt="Studio view of light tan mid-height women’s hiking boots with lavender lace accents." loading="lazy" width="640" height="640">
 <h3>Columbia Women&#x27;s Newton Ridge Plus Waterproof Amped Hiking Boot</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0CLW3R3SG?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/columbia-women-s-newton-ridge-plus-waterproof.html">Details</a></p></article><article class="product" data-sub="Women Hiking Boots" data-name="nortiv 8 women&#x27;s waterproof hiking boots for trekking">
 <span class="badge">Women Hiking Boots</span>
-<img src="images/hiking-supplied/b093w3v5zw-hero.webp" alt="Studio view of plum and charcoal mid-height trekking boots." loading="lazy" width="640" height="640">
+<img src="images/nortiv-8-women-s-waterproof-hiking-boots.webp" alt="Studio view of plum and charcoal mid-height trekking boots." loading="lazy" width="640" height="640">
 <h3>NORTIV 8 Women&#x27;s Waterproof Hiking Boots for Trekking</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B093W3V5ZW?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/nortiv-8-women-s-waterproof-hiking-boots.html">Details</a></p></article><article class="product" data-sub="Women Trail Shoes" data-name="new balance women&#x27;s fresh foam x hierro v9 trail running shoes">
 <span class="badge">Women Trail Shoes</span>
-<img src="images/hiking-supplied/b0d2y8m7xz-hero.webp" alt="Studio view of seafoam and coral cushioned trail running shoes." loading="lazy" width="640" height="640">
+<img src="images/new-balance-women-s-fresh-foam-x.webp" alt="Studio view of seafoam and coral cushioned trail running shoes." loading="lazy" width="640" height="640">
 <h3>New Balance Women&#x27;s Fresh Foam X Hierro V9 Trail Running Shoes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D2Y8M7XZ?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/new-balance-women-s-fresh-foam-x.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="cc-los women&#x27;s waterproof lightweight hiking shoes, non-slip outdoor walking">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b0gd18md51-hero.webp" alt="Studio view of sand and charcoal low-cut hiking shoes." loading="lazy" width="640" height="640">
+<img src="images/cc-los-women-s-waterproof-lightweight-hiking.webp" alt="Studio view of sand and charcoal low-cut hiking shoes." loading="lazy" width="640" height="640">
 <h3>CC-Los Women&#x27;s Waterproof Lightweight Hiking Shoes, Non-Slip Outdoor Walking</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0GD18MD51?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/cc-los-women-s-waterproof-lightweight-hiking.html">Details</a></p></article><article class="product" data-sub="Women Hiking Sandals" data-name="ubfen womens hiking sandals with comfortable arch support">
 <span class="badge">Women Hiking Sandals</span>
-<img src="images/hiking-supplied/b0c6glpm59-hero.webp" alt="Studio view of muted rose and charcoal hiking sandals." loading="lazy" width="640" height="640">
+<img src="images/ubfen-womens-hiking-sandals-comfortable-arch-support.webp" alt="Studio view of muted rose and charcoal hiking sandals." loading="lazy" width="640" height="640">
 <h3>UBFEN Womens Hiking Sandals with Comfortable Arch Support</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0C6GLPM59?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/ubfen-womens-hiking-sandals-comfortable-arch-support.html">Details</a></p></article><article class="product" data-sub="Women Winter Boots" data-name="anjoufemme womens hiking snow winter boots, waterproof warm fur ankle boots">
 <span class="badge">Women Winter Boots</span>
-<img src="images/hiking-supplied/b094qv59m2-hero.webp" alt="Studio view of camel-colored ankle winter boots with cream faux fur cuffs." loading="lazy" width="640" height="640">
+<img src="images/anjoufemme-womens-hiking-snow-winter-boots-waterproof.webp" alt="Studio view of camel-colored ankle winter boots with cream faux fur cuffs." loading="lazy" width="640" height="640">
 <h3>ANJOUFEMME Womens Hiking Snow Winter Boots, Waterproof Warm Fur Ankle Boots</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B094QV59M2?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/anjoufemme-womens-hiking-snow-winter-boots-waterproof.html">Details</a></p></article><article class="product" data-sub="Women Hiking Boots" data-name="anjoufemme women hiking boots, water-resistant fall winter snow outdoor">
 <span class="badge">Women Hiking Boots</span>
-<img src="images/hiking-supplied/b0d4qzhmt9-hero.webp" alt="Studio view of dark gray mid-height fall hiking boots with brown laces." loading="lazy" width="640" height="640">
+<img src="images/anjoufemme-women-hiking-boots-water-resistant-fall.webp" alt="Studio view of dark gray mid-height fall hiking boots with brown laces." loading="lazy" width="640" height="640">
 <h3>ANJOUFEMME Women Hiking Boots, Water-Resistant Fall Winter Snow Outdoor</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0D4QZHMT9?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/anjoufemme-women-hiking-boots-water-resistant-fall.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="merrell womens alverstone 2 hiking shoe">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b09zq2b28p-hero.webp" alt="Studio view of gray and violet low-cut hiking shoes." loading="lazy" width="640" height="640">
+<img src="images/merrell-womens-alverstone-2-hiking-shoe.webp" alt="Studio view of gray and violet low-cut hiking shoes." loading="lazy" width="640" height="640">
 <h3>Merrell Womens Alverstone 2 Hiking Shoe</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B09ZQ2B28P?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/merrell-womens-alverstone-2-hiking-shoe.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="adidas women&#x27;s terrex skychaser ax5 hiking shoes">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b0dhvz2yh4-hero.webp" alt="Studio view of cream and olive athletic trail hiking shoes." loading="lazy" width="640" height="640">
+<img src="images/adidas-women-s-terrex-skychaser-ax5-hiking.webp" alt="Studio view of cream and olive athletic trail hiking shoes." loading="lazy" width="640" height="640">
 <h3>adidas Women&#x27;s Terrex Skychaser AX5 Hiking Shoes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0DHVZ2YH4?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/adidas-women-s-terrex-skychaser-ax5-hiking.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="nortiv 8 women&#x27;s lightweight hiking shoes">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b0b3xb4wht-hero.webp" alt="Studio view of light blue and gray lightweight hiking sneakers." loading="lazy" width="640" height="640">
+<img src="images/nortiv-8-women-s-lightweight-hiking-shoes.webp" alt="Studio view of light blue and gray lightweight hiking sneakers." loading="lazy" width="640" height="640">
 <h3>NORTIV 8 Women&#x27;s Lightweight Hiking Shoes</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0B3XB4WHT?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/nortiv-8-women-s-lightweight-hiking-shoes.html">Details</a></p></article><article class="product" data-sub="Women Hiking Shoes" data-name="nortiv 8 women&#x27;s waterproof hiking shoes, lightweight">
 <span class="badge">Women Hiking Shoes</span>
-<img src="images/hiking-supplied/b0gdd44xw8-hero.webp" alt="Studio view of dusty purple and charcoal hiking shoes." loading="lazy" width="640" height="640">
+<img src="images/nortiv-8-women-s-waterproof-hiking-shoes.webp" alt="Studio view of dusty purple and charcoal hiking shoes." loading="lazy" width="640" height="640">
 <h3>NORTIV 8 Women&#x27;s Waterproof Hiking Shoes, Lightweight</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0GDD44XW8?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
 <a class="button alt" href="products/nortiv-8-women-s-waterproof-hiking-shoes.html">Details</a></p></article></div>
