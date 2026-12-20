@@ -60,7 +60,7 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
  .hero-cta .button{width:100%;font-size:16px}
 }
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rockhounding Gear Guides, Best-Of Lists & Comparisons | Rockhound Maps", "description": "All Rockhound Maps shop guides: best rock hammers, geology kits, tumblers, UV lights, collecting bags, gifts, checklists and head-to-head comparisons.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/articles"}</script></head>
-<body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="/">Shop</a><a href="rockhounding">Rockhounding</a><a href="camping">Camping</a><a href="hiking">Hiking</a><a href="articles">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist">Checklist</a></nav></header>
+<body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="/">Shop</a><a href="rockhounding">Rockhounding</a><a href="camping">Camping</a><a href="hiking">Hiking</a><a href="articles">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist">Checklist</a><a href="https://rockhoundmaps.com">Find locations</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks are research-based from listing specifications unless stated otherwise — check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
 <h1>Guides, best-of lists &amp; comparisons</h1><p class="lede">Every guide explains who should skip each pick. No invented testing, prices or ratings.</p>
 <h2>Best-of guides</h2><ul>
@@ -95,5 +95,30 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <li><a href="best-camping-lantern-for-rockhounding">Best camping lantern for rockhounding trips</a></li>
 <li><a href="best-tent-and-canopy-for-rockhounding">Best tent and canopy for base camps</a></li>
 <li><a href="best-merino-wool-hiking-socks">Best merino wool hiking socks</a></li>
-</ul></section></main><footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a> · <a href="articles">All guides</a></p>
-<small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small></footer></body></html>
+</ul></section><section class="card"><h2>Trip and seasonal guides</h2><ul><li><a href="arizona-rockhounding-gear">Arizona Rockhounding Gear</a></li><li><a href="beach-agate-hunting-gear">Beach Agate Hunting Gear</a></li><li><a href="beginner-vs-advanced-rockhounding-kit">Beginner Vs Advanced Rockhounding Kit</a></li><li><a href="winter-rockhounding-gear">Winter Rockhounding Gear</a></li></ul></section>
+<section class="card"><h2>Get the free Rockhounding Gear Checklist</h2>
+<p>Join the Rockhound Maps list for the printable gear checklist, new buying guides and seasonal collecting tips. No spam — unsubscribe any time.</p>
+<form action="https://formspree.io/f/mdezwkye" method="POST">
+<label for="email-articles">Email address</label><br>
+<input type="email" id="email-articles" name="email" required placeholder="you@example.com" style="width:100%;max-width:420px;padding:12px;font:inherit;margin:8px 0">
+<input type="hidden" name="source" value="articles">
+<input type="hidden" name="_subject" value="New Rockhound Maps checklist signup">
+<input type="hidden" name="_next" value="https://shop.rockhoundmaps.com/thank-you">
+<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+<br><button class="button" type="submit">Send me the checklist</button>
+</form>
+<p><small>We use Formspree to process signups. Questions? Email <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a>.</small></p></section>
+</main><footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a> · <a href="articles">All guides</a></p>
+<small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small><p>Location guides: <a href="https://rockhoundmaps.com">rockhoundmaps.com</a> (US) · <a href="https://ca.rockhoundmaps.com">ca.rockhoundmaps.com</a> (Canada). Always confirm access and collecting rules before you collect.</p></footer>
+<script>
+document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=f.querySelector('button[type=submit]'); if(btn){btn.disabled=true;btn.textContent='Sending...';}
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(r.ok){ window.location.href='thank-you'; } else { f.submit(); } })
+      .catch(function(){ f.submit(); });
+  });
+});
+</script>
+</body></html>

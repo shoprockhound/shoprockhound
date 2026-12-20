@@ -63,7 +63,7 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What to bring rockhounding", "description": "Rockhounding kit checklist by trip type: beach agate, desert geodes, fee mines, fossil hunting and UV mineral trips. Tools, safety and specimen storage.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/rockhounding-kit-checklist"}</script></head>
 <body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
-<nav><a href="/">Shop</a><a href="rockhounding">Rockhounding</a><a href="camping">Camping</a><a href="hiking">Hiking</a><a href="articles">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist">Checklist</a></nav></header>
+<nav><a href="/">Shop</a><a href="rockhounding">Rockhounding</a><a href="camping">Camping</a><a href="hiking">Hiking</a><a href="articles">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist">Checklist</a><a href="https://rockhoundmaps.com">Find locations</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks below are research-based from manufacturer/listing specifications unless stated otherwise — check the Amazon listing for current price, options and included items before buying.</p>
 <h1>What to bring rockhounding</h1><p class="lede">Pack for the terrain and the rules. Some sites ban hammers, some require them, and look-only sites need only a camera and a loupe.</p>
 <h2>Every trip</h2><ul><li>Offline maps, land-manager rules, water, sun protection, sturdy footwear</li>
@@ -94,6 +94,44 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <img src="images/4pcs-geology-rock-pick-hammer-kit-geology.webp" alt="Studio view of compact geology starter kit with a rock pick, guarded chisel, goggles and loupe." loading="lazy" width="640" height="640">
 <h3>TZDTMEOS 4pcs Geology Kit</h3>
 <p><a class="button" href="https://www.amazon.com/dp/B0C3MH1QHN?tag=rockhound02-20" rel="sponsored noopener" target="_blank">View on Amazon</a>
-<a class="button alt" href="products/4pcs-geology-rock-pick-hammer-kit-geology">Details</a></p></article></div></section></main>
+<a class="button alt" href="products/4pcs-geology-rock-pick-hammer-kit-geology">Details</a></p></article></div></section>
+<section class="card"><h2>Gear checklist by trip type — print it</h2>
+<p>Print this page or save it as a PDF from your browser and keep it in your gear bin. Tick items off before you leave:</p>
+<ul>
+<li>☐ Rock hammer / geology kit &nbsp; ☐ Eye protection &nbsp; ☐ Collecting bag or pouch</li>
+<li>☐ Backpack &nbsp; ☐ Water (more than you think) &nbsp; ☐ Food and sun protection</li>
+<li>☐ Sturdy boots &nbsp; ☐ Merino socks &nbsp; ☐ Trekking poles for steep ground</li>
+<li>☐ Headlamp &nbsp; ☐ First aid kit &nbsp; ☐ Field guide for the area</li>
+<li>☐ Containers/labels for specimens &nbsp; ☐ Phone battery / power bank</li>
+<li>☐ Confirmed: land access, collecting rules, permits, weather</li>
+</ul>
+<p><button class="button" onclick="window.print()">Print this checklist</button></p>
+<p><small>Want new guides and seasonal gear tips? Bookmark the <a href="articles">guides index</a> and check back — new buying guides are added as the shop grows.</small></p></section>
+
+<section class="card"><h2>Get the free Rockhounding Gear Checklist</h2>
+<p>Join the Rockhound Maps list for the printable gear checklist, new buying guides and seasonal collecting tips. No spam — unsubscribe any time.</p>
+<form action="https://formspree.io/f/mdezwkye" method="POST">
+<label for="email-checklist">Email address</label><br>
+<input type="email" id="email-checklist" name="email" required placeholder="you@example.com" style="width:100%;max-width:420px;padding:12px;font:inherit;margin:8px 0">
+<input type="hidden" name="source" value="checklist">
+<input type="hidden" name="_subject" value="New Rockhound Maps checklist signup">
+<input type="hidden" name="_next" value="https://shop.rockhoundmaps.com/thank-you">
+<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+<br><button class="button" type="submit">Send me the checklist</button>
+</form>
+<p><small>We use Formspree to process signups. Questions? Email <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a>.</small></p></section>
+<section class="card"><h2>Download the checklist PDF</h2><p><a class="button" href="rockhounding-gear-checklist.pdf" download>Download checklist PDF</a></p></section></main>
 <footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a></p>
-<small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small></footer></body></html>
+<small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small><p>Location guides: <a href="https://rockhoundmaps.com">rockhoundmaps.com</a> (US) · <a href="https://ca.rockhoundmaps.com">ca.rockhoundmaps.com</a> (Canada). Always confirm access and collecting rules before you collect.</p></footer>
+<script>
+document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=f.querySelector('button[type=submit]'); if(btn){btn.disabled=true;btn.textContent='Sending...';}
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(r.ok){ window.location.href='thank-you'; } else { f.submit(); } })
+      .catch(function(){ f.submit(); });
+  });
+});
+</script>
+</body></html>
