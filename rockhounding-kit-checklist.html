@@ -60,6 +60,18 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
  .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
  .hero-cta .button{width:100%;font-size:16px}
 }
+
+.cl-bar{height:12px;border-radius:99px;background:#e4def0;overflow:hidden}.cl-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8590c,#f59f00,#2f9e44,#1c7ed6,#7048e8);transition:width .3s}
+.cl-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:8px 0 14px;font-weight:bold}
+.cl-btn{font:inherit;font-size:13px;font-weight:bold;background:#fff;border:1px solid #cbbf9d;border-radius:99px;padding:5px 12px;cursor:pointer}
+.cl-sec{border:1px solid #e4def0;border-left:7px solid hsl(var(--h) 62% 42%);border-radius:14px;margin:0 0 12px;overflow:hidden;background:#fff}
+.cl-sec summary{cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;background:hsl(var(--h) 60% 94%);list-style:none}
+.cl-ic{font-size:24px}.cl-tt{flex:1}.cl-tt small{display:block;color:#526053}.cl-ct{font-weight:bold}
+.cl-list{list-style:none;margin:0;padding:6px 10px}.cl-list label{display:flex;gap:10px;align-items:flex-start;padding:9px 6px;cursor:pointer;border-radius:8px}
+.cl-list label:hover{background:#f7f5ee}.cl-box{width:22px;height:22px;flex:none;margin-top:1px;accent-color:#294b37}
+.cl-tx{flex:1}.cl-tx small{display:block;color:#526053}.cl-star{color:#b7791f;font-weight:bold}
+.cl-list input:checked ~ .cl-tx{text-decoration:line-through;color:#6b6580}
+@media print{header,footer,.sticky-cta,form,.cl-btn{display:none!important}.cl-sec{break-inside:avoid}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What to bring rockhounding", "description": "Rockhounding kit checklist by trip type: beach agate, desert geodes, fee mines, fossil hunting and UV mineral trips. Tools, safety and specimen storage.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/rockhounding-kit-checklist"}</script></head>
 <body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
@@ -109,7 +121,7 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <p><small>Want new guides and seasonal gear tips? Bookmark the <a href="articles">guides index</a> and check back — new buying guides are added as the shop grows.</small></p></section>
 
 <section class="card"><h2>Get the free Rockhounding Gear Checklist</h2>
-<p>Join the Rockhound Maps list for the printable gear checklist, new buying guides and seasonal collecting tips. No spam — unsubscribe any time.</p>
+<p>Enter your email and you'll go straight to the download page for the printable gear checklist. We'll only use your email for Rockhound Maps updates — no spam.</p>
 <form action="https://formspree.io/f/mdezwkye" method="POST">
 <label for="email-checklist">Email address</label><br>
 <input type="email" id="email-checklist" name="email" required placeholder="you@example.com" style="width:100%;max-width:420px;padding:12px;font:inherit;margin:8px 0">
@@ -117,10 +129,111 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <input type="hidden" name="_subject" value="New Rockhound Maps checklist signup">
 <input type="hidden" name="_next" value="https://shop.rockhoundmaps.com/thank-you">
 <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-<br><button class="button" type="submit">Send me the checklist</button>
+<br><button class="button" type="submit">Get the checklist</button>
 </form>
 <p><small>We use Formspree to process signups. Questions? Email <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a>.</small></p></section>
-<section class="card"><h2>Download the checklist PDF</h2><p><a class="button" href="rockhounding-gear-checklist.pdf" download>Download checklist PDF</a></p></section></main>
+<section class="card"><h2>Download the checklist PDF</h2><p><a class="button" href="rockhounding-gear-checklist.pdf" download>Download checklist PDF</a></p></section><section class="card" id="interactive-checklist"><h2>Interactive field checklist — tap to tick</h2>
+<p>Your progress is saved on this device. ★ marks essentials. Open the trip-type sections that match where you are headed, tick items as you pack, then download your list.</p>
+<div class="cl-bar"><i id="cl-fill"></i></div><div class="cl-row"><span id="cl-count">0 of 76 packed</span><span><button type="button" class="cl-btn" id="cl-expand">Expand all</button> <button type="button" class="cl-btn" id="cl-reset">Clear all</button></span></div>
+<details class="cl-sec" style="--h:262" open><summary><span class="cl-ic">🎒</span><span class="cl-tt"><b>Every trip</b><small>Pack these for any outing</small></span><span class="cl-ct" data-sec="core"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="core0" data-s="core" data-label="Rock hammer / geology kit" data-sec-name="Every trip"><span>🔨</span><span class="cl-tx">Rock hammer / geology kit</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core1" data-s="core" data-label="Safety glasses (ANSI Z87.1 or better)" data-sec-name="Every trip"><span>🥽</span><span class="cl-tx">Safety glasses (ANSI Z87.1 or better)<small>Wear whenever anyone is striking rock</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core2" data-s="core" data-label="Hard hat" data-sec-name="Every trip"><span>🪖</span><span class="cl-tx">Hard hat<small>Cliffs, road cuts, quarry walls</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core3" data-s="core" data-label="Collecting bag or pouch" data-sec-name="Every trip"><span>👝</span><span class="cl-tx">Collecting bag or pouch</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core4" data-s="core" data-label="Backpack" data-sec-name="Every trip"><span>🎒</span><span class="cl-tx">Backpack</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core5" data-s="core" data-label="Water, 2 L or more per person" data-sec-name="Every trip"><span>💧</span><span class="cl-tx">Water, 2 L or more per person<small>More in heat</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core6" data-s="core" data-label="Food and snacks" data-sec-name="Every trip"><span>🍎</span><span class="cl-tx">Food and snacks</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core7" data-s="core" data-label="Sunscreen, hat, sunglasses" data-sec-name="Every trip"><span>🧴</span><span class="cl-tx">Sunscreen, hat, sunglasses</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core8" data-s="core" data-label="Sturdy boots and merino socks" data-sec-name="Every trip"><span>🥾</span><span class="cl-tx">Sturdy boots and merino socks</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core9" data-s="core" data-label="Rain jacket and extra layer" data-sec-name="Every trip"><span>🧥</span><span class="cl-tx">Rain jacket and extra layer<small>Weather turns fast</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core10" data-s="core" data-label="Work gloves" data-sec-name="Every trip"><span>🧤</span><span class="cl-tx">Work gloves<small>Sharp edges</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core11" data-s="core" data-label="Field guide for the area" data-sec-name="Every trip"><span>📖</span><span class="cl-tx">Field guide for the area</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core12" data-s="core" data-label="10x loupe or hand lens" data-sec-name="Every trip"><span>🔍</span><span class="cl-tx">10x loupe or hand lens<small>Check specimens in the field</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core13" data-s="core" data-label="Containers, zip bags and labels" data-sec-name="Every trip"><span>🏷️</span><span class="cl-tx">Containers, zip bags and labels</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core14" data-s="core" data-label="Newspaper or bubble wrap" data-sec-name="Every trip"><span>🗞️</span><span class="cl-tx">Newspaper or bubble wrap<small>Protect fragile pieces</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core15" data-s="core" data-label="Notebook, pencil and marker" data-sec-name="Every trip"><span>📓</span><span class="cl-tx">Notebook, pencil and marker<small>Log location and date</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="core16" data-s="core" data-label="Soft brush and small trowel" data-sec-name="Every trip"><span>🪥</span><span class="cl-tx">Soft brush and small trowel</span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:200" open><summary><span class="cl-ic">🔋</span><span class="cl-tt"><b>Power and phone</b><small>Stay charged and findable</small></span><span class="cl-ct" data-sec="power"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="power0" data-s="power" data-label="Power bank, fully charged" data-sec-name="Power and phone"><span>🔌</span><span class="cl-tx">Power bank, fully charged<small>Charge the night before</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power1" data-s="power" data-label="Charging cables, plus one spare" data-sec-name="Power and phone"><span>🔗</span><span class="cl-tx">Charging cables, plus one spare<small>Short and long</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power2" data-s="power" data-label="Car charger / 12 V adapter" data-sec-name="Power and phone"><span>🚗</span><span class="cl-tx">Car charger / 12 V adapter<small>Top up on the drive out</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power3" data-s="power" data-label="Foldable solar panel" data-sec-name="Power and phone"><span>☀️</span><span class="cl-tx">Foldable solar panel<small>Multi-day desert trips</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power4" data-s="power" data-label="Offline maps downloaded" data-sec-name="Power and phone"><span>📴</span><span class="cl-tx">Offline maps downloaded<small>Coverage is often missing at sites</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power5" data-s="power" data-label="GPS or location-sharing app" data-sec-name="Power and phone"><span>📍</span><span class="cl-tx">GPS or location-sharing app<small>Drop a pin at your car</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power6" data-s="power" data-label="Waterproof phone pouch" data-sec-name="Power and phone"><span>💦</span><span class="cl-tx">Waterproof phone pouch<small>Beach, rain, creeks</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power7" data-s="power" data-label="Low power mode on" data-sec-name="Power and phone"><span>✈️</span><span class="cl-tx">Low power mode on<small>Saves battery without signal</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="power8" data-s="power" data-label="Whistle and spare radio or batteries" data-sec-name="Power and phone"><span>📻</span><span class="cl-tx">Whistle and spare radio or batteries<small>Safety signal if phones fail</small></span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:350" open><summary><span class="cl-ic">⛑️</span><span class="cl-tt"><b>Safety and first aid</b><small>Hope you never need it</small></span><span class="cl-ct" data-sec="safe"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="safe0" data-s="safe" data-label="First aid kit" data-sec-name="Safety and first aid"><span>🩹</span><span class="cl-tx">First aid kit<small>Bandages, tape, antiseptic, pain relief</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe1" data-s="safe" data-label="Tweezers and tick remover" data-sec-name="Safety and first aid"><span>📌</span><span class="cl-tx">Tweezers and tick remover</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe2" data-s="safe" data-label="Electrolytes" data-sec-name="Safety and first aid"><span>🧂</span><span class="cl-tx">Electrolytes<small>Heat days</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe3" data-s="safe" data-label="Small flashlight" data-sec-name="Safety and first aid"><span>🔦</span><span class="cl-tx">Small flashlight<small>Even on day trips</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe4" data-s="safe" data-label="Trip plan shared with someone" data-sec-name="Safety and first aid"><span>🗣️</span><span class="cl-tx">Trip plan shared with someone<small>Where you&#x27;re going and when you&#x27;ll be back</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe5" data-s="safe" data-label="ID and emergency contacts" data-sec-name="Safety and first aid"><span>🪪</span><span class="cl-tx">ID and emergency contacts</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe6" data-s="safe" data-label="Personal medications" data-sec-name="Safety and first aid"><span>💊</span><span class="cl-tx">Personal medications<small>Allergy and prescription needs</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="safe7" data-s="safe" data-label="Know your local hazards" data-sec-name="Safety and first aid"><span>🐍</span><span class="cl-tx">Know your local hazards<small>Snakes, old mine workings, flash floods</small></span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:150" open><summary><span class="cl-ic">🗺️</span><span class="cl-tt"><b>Before you leave</b><small>Do this at home</small></span><span class="cl-ct" data-sec="leave"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="leave0" data-s="leave" data-label="Land access confirmed" data-sec-name="Before you leave"><span>📜</span><span class="cl-tx">Land access confirmed<small>Public, BLM, state or private with permission</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="leave1" data-s="leave" data-label="Collecting rules checked" data-sec-name="Before you leave"><span>⚖️</span><span class="cl-tx">Collecting rules checked<small>Quantity limits, hand tools only, no-collect zones</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="leave2" data-s="leave" data-label="Weather and road conditions" data-sec-name="Before you leave"><span>🌦️</span><span class="cl-tx">Weather and road conditions</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="leave3" data-s="leave" data-label="Vehicle ready: full tank, spare tire" data-sec-name="Before you leave"><span>🛞</span><span class="cl-tx">Vehicle ready: full tank, spare tire</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="leave4" data-s="leave" data-label="Paper map or printed directions" data-sec-name="Before you leave"><span>📄</span><span class="cl-tx">Paper map or printed directions<small>Backup for dead phones</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="leave5" data-s="leave" data-label="Cash for fees or tips" data-sec-name="Before you leave"><span>💵</span><span class="cl-tx">Cash for fees or tips<small>Many sites are cash only</small></span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:190"><summary><span class="cl-ic">🌊</span><span class="cl-tt"><b>Beach agate</b><small>Shores, tides and cobble</small></span><span class="cl-ct" data-sec="beach"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="beach0" data-s="beach" data-label="Mesh collecting pouch" data-sec-name="Beach agate"><span>🛍️</span><span class="cl-tx">Mesh collecting pouch<small>Rinse as you walk</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach1" data-s="beach" data-label="Crossbody sling" data-sec-name="Beach agate"><span>👜</span><span class="cl-tx">Crossbody sling<small>Hands free</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach2" data-s="beach" data-label="Water shoes or grippy sandals" data-sec-name="Beach agate"><span>🩴</span><span class="cl-tx">Water shoes or grippy sandals</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach3" data-s="beach" data-label="Tide table checked" data-sec-name="Beach agate"><span>🌙</span><span class="cl-tx">Tide table checked<small>Low tide is prime time</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach4" data-s="beach" data-label="Neoprene gloves or windbreaker" data-sec-name="Beach agate"><span>🧤</span><span class="cl-tx">Neoprene gloves or windbreaker<small>Cold water</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach5" data-s="beach" data-label="Towel and dry socks" data-sec-name="Beach agate"><span>🧦</span><span class="cl-tx">Towel and dry socks</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="beach6" data-s="beach" data-label="Watch for sneaker waves" data-sec-name="Beach agate"><span>🌊</span><span class="cl-tx">Watch for sneaker waves<small>Never turn your back on the surf</small></span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:28"><summary><span class="cl-ic">🏜️</span><span class="cl-tt"><b>Desert and remote</b><small>Heat, distance and no signal</small></span><span class="cl-ct" data-sec="desert"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="desert0" data-s="desert" data-label="Pop-up canopy for shade" data-sec-name="Desert and remote"><span>⛺</span><span class="cl-tx">Pop-up canopy for shade</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert1" data-s="desert" data-label="Extra water and electrolytes" data-sec-name="Desert and remote"><span>🥤</span><span class="cl-tx">Extra water and electrolytes</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert2" data-s="desert" data-label="Trekking poles" data-sec-name="Desert and remote"><span>🦯</span><span class="cl-tx">Trekking poles</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert3" data-s="desert" data-label="Satellite communicator" data-sec-name="Desert and remote"><span>🛰️</span><span class="cl-tx">Satellite communicator</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert4" data-s="desert" data-label="Camp lantern and power station" data-sec-name="Desert and remote"><span>🏮</span><span class="cl-tx">Camp lantern and power station</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert5" data-s="desert" data-label="Long sleeves, wide-brim hat, gaiters" data-sec-name="Desert and remote"><span>👒</span><span class="cl-tx">Long sleeves, wide-brim hat, gaiters<small>Sun, thorns, snakes</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert6" data-s="desert" data-label="Spare tire, jack, repair kit, shovel" data-sec-name="Desert and remote"><span>🛞</span><span class="cl-tx">Spare tire, jack, repair kit, shovel</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert7" data-s="desert" data-label="Paper map or compass" data-sec-name="Desert and remote"><span>🧭</span><span class="cl-tx">Paper map or compass</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="desert8" data-s="desert" data-label="Extra food for an unplanned night" data-sec-name="Desert and remote"><span>🥫</span><span class="cl-tx">Extra food for an unplanned night</span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:95"><summary><span class="cl-ic">⛏️</span><span class="cl-tt"><b>Fee mine or quarry</b><small>Heavier tools, stricter rules</small></span><span class="cl-ct" data-sec="mine"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="mine0" data-s="mine" data-label="22 oz hammer and chisels" data-sec-name="Fee mine or quarry"><span>🔨</span><span class="cl-tx">22 oz hammer and chisels</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine1" data-s="mine" data-label="Bucket for finds" data-sec-name="Fee mine or quarry"><span>🪣</span><span class="cl-tx">Bucket for finds</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine2" data-s="mine" data-label="Heavy gloves" data-sec-name="Fee mine or quarry"><span>🧤</span><span class="cl-tx">Heavy gloves</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine3" data-s="mine" data-label="High-vis vest" data-sec-name="Fee mine or quarry"><span>🦺</span><span class="cl-tx">High-vis vest<small>Often mandatory</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine4" data-s="mine" data-label="Pry bar, 12 to 18 in" data-sec-name="Fee mine or quarry"><span>🪛</span><span class="cl-tx">Pry bar, 12 to 18 in<small>Lifts slabs, opens cracks</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine5" data-s="mine" data-label="Screen or sieve and small shovel" data-sec-name="Fee mine or quarry"><span>🪤</span><span class="cl-tx">Screen or sieve and small shovel<small>Gem gravel and dig sites</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine6" data-s="mine" data-label="Knee pads" data-sec-name="Fee mine or quarry"><span>🦵</span><span class="cl-tx">Knee pads</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine7" data-s="mine" data-label="Fees, permit and hours checked" data-sec-name="Fee mine or quarry"><span>🎟️</span><span class="cl-tx">Fees, permit and hours checked</span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="mine8" data-s="mine" data-label="Tool and site rules confirmed" data-sec-name="Fee mine or quarry"><span>📋</span><span class="cl-tx">Tool and site rules confirmed</span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:285"><summary><span class="cl-ic">🔦</span><span class="cl-tt"><b>Night and UV</b><small>Fluorescent minerals after dark</small></span><span class="cl-ct" data-sec="night"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="night0" data-s="night" data-label="Headlamp with red mode" data-sec-name="Night and UV"><span>🔦</span><span class="cl-tx">Headlamp with red mode<small>Keeps night vision</small></span> <span class="cl-star" title="Essential">★</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="night1" data-s="night" data-label="Spare headlamp batteries" data-sec-name="Night and UV"><span>🔋</span><span class="cl-tx">Spare headlamp batteries</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="night2" data-s="night" data-label="UV light, filtered 365 nm" data-sec-name="Night and UV"><span>🟣</span><span class="cl-tx">UV light, filtered 365 nm<small>Check which minerals fluoresce at your site</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="night3" data-s="night" data-label="UV-blocking glasses" data-sec-name="Night and UV"><span>🕶️</span><span class="cl-tx">UV-blocking glasses<small>Protect eyes from short-wave lamps</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="night4" data-s="night" data-label="Dark cloth or tarp" data-sec-name="Night and UV"><span>🌑</span><span class="cl-tx">Dark cloth or tarp<small>Blocks stray light</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="night5" data-s="night" data-label="Night access and rules confirmed" data-sec-name="Night and UV"><span>🚪</span><span class="cl-tx">Night access and rules confirmed</span> <span class="cl-star" title="Essential">★</span></label></li>
+</ul></details>
+<details class="cl-sec" style="--h:320"><summary><span class="cl-ic">🧺</span><span class="cl-tt"><b>After the trip</b><small>Close the loop</small></span><span class="cl-ct" data-sec="after"></span></summary><ul class="cl-list">
+<li><label><input type="checkbox" class="cl-box" data-k="after0" data-s="after" data-label="Label specimens with place and date" data-sec-name="After the trip"><span>🏷️</span><span class="cl-tx">Label specimens with place and date<small>Do it while you remember</small></span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="after1" data-s="after" data-label="Wash and dry finds" data-sec-name="After the trip"><span>🚿</span><span class="cl-tx">Wash and dry finds</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="after2" data-s="after" data-label="Restock the first aid kit" data-sec-name="After the trip"><span>🩹</span><span class="cl-tx">Restock the first aid kit</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="after3" data-s="after" data-label="Recharge power bank and headlamp" data-sec-name="After the trip"><span>🔌</span><span class="cl-tx">Recharge power bank and headlamp</span></label></li>
+<li><label><input type="checkbox" class="cl-box" data-k="after4" data-s="after" data-label="Leave no trace: fill holes, pack out trash" data-sec-name="After the trip"><span>🧹</span><span class="cl-tx">Leave no trace: fill holes, pack out trash<small>Do this before you leave the site</small></span></label></li>
+</ul></details>
+<p id="cl-done" style="display:none"><strong>🎉 All packed. Happy hunting!</strong></p>
+<p><button type="button" class="button" id="cl-download">⬇ Download my ticked list</button>
+<a class="button alt" href="rockhounding-gear-checklist.pdf" download>Download blank PDF</a>
+<button type="button" class="button alt" id="cl-print">Print / save as PDF</button></p>
+<p><small>Download saves a text file with ✓ packed and ☐ still-to-pack items, so you can keep it on your phone or share it with your trip partner.</small></p></section><p style="text-align:center;margin-top:18px"><strong>Revisit to plan your rockhounding:</strong> <a href="https://rockhoundmaps.com">https://rockhoundmaps.com</a></p></main>
 <footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a></p>
 <small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small><p>Location guides: <a href="https://rockhoundmaps.com">rockhoundmaps.com</a> (US) · <a href="https://ca.rockhoundmaps.com">ca.rockhoundmaps.com</a> (Canada). Always confirm access and collecting rules before you collect.</p></footer>
 <script>
@@ -133,5 +246,30 @@ document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){
       .catch(function(){ f.submit(); });
   });
 });
+</script>
+
+<script>
+(function(){
+var KEY="rockhound-checklist-v1",st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+var boxes=[].slice.call(document.querySelectorAll(".cl-box"));
+boxes.forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener("change",function(){if(b.checked)st[b.dataset.k]=1;else delete st[b.dataset.k];try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd();});});
+function upd(){var c=boxes.filter(function(b){return b.checked}).length;
+document.getElementById("cl-fill").style.width=(c/boxes.length*100)+"%";
+document.getElementById("cl-count").textContent=c+" of "+boxes.length+" packed";
+document.getElementById("cl-done").style.display=(c===boxes.length)?"block":"none";
+document.querySelectorAll(".cl-ct").forEach(function(el){var b=boxes.filter(function(x){return x.dataset.s===el.dataset.sec});el.textContent=b.filter(function(x){return x.checked}).length+"/"+b.length;});}
+document.getElementById("cl-reset").addEventListener("click",function(){if(!this.dataset.sure){this.dataset.sure=1;this.textContent="Tap again to clear";var me=this;setTimeout(function(){delete me.dataset.sure;me.textContent="Clear all"},3000);return}st={};try{localStorage.removeItem(KEY)}catch(e){}boxes.forEach(function(b){b.checked=false});this.textContent="Clear all";delete this.dataset.sure;upd();});
+document.getElementById("cl-expand").addEventListener("click",function(){var secs=document.querySelectorAll(".cl-sec");var anyClosed=[].some.call(secs,function(s){return !s.open});secs.forEach(function(s){s.open=anyClosed});this.textContent=anyClosed?"Collapse all":"Expand all";});
+document.getElementById("cl-print").addEventListener("click",function(){document.querySelectorAll(".cl-sec").forEach(function(s){s.open=true});window.print();});
+document.getElementById("cl-download").addEventListener("click",function(){
+var lines=["Rockhounding Field Checklist","Rockhound Maps - shop.rockhoundmaps.com",""],cur="";
+boxes.forEach(function(b){if(b.dataset.secName!==cur){cur=b.dataset.secName;lines.push("",cur.toUpperCase());}
+lines.push((b.checked?"[x] ":"[ ] ")+b.dataset.label);});
+lines.push("","Revisit to plan your rockhounding: https://rockhoundmaps.com");lines.push("","Always confirm access and collecting rules. A map pin is not permission to collect.");
+var blob=new Blob([lines.join("\n")],{type:"text/plain"});var a=document.createElement("a");
+a.href=URL.createObjectURL(blob);a.download="my-rockhounding-checklist.txt";a.click();URL.revokeObjectURL(a.href);});
+upd();
+})();
 </script>
 </body></html>
