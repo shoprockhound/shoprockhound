@@ -65,6 +65,27 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
  .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
  .hero-cta .button{width:100%;font-size:16px}
 }
+
+.compare-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.compare-table th,.compare-table td{border:1px solid #d8cfae;padding:9px 10px;text-align:left;vertical-align:top}
+.compare-table th{background:#294b37;color:#fff}
+.compare-table tr:nth-child(even) td{background:#f7f5ee}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.paired-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.paired-grid a{display:block;background:#fff;border:1px solid #d8cfae;border-radius:12px;padding:14px;text-decoration:none}
+.paired-grid a:hover{border-color:#294b37}
+.visual-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+.visual-strip figure{margin:0}.visual-strip img{width:100%;height:150px;object-fit:cover;border-radius:12px}
+.visual-strip figcaption{font-size:12px;color:#526053;margin-top:4px}
+.community-box{background:#eef4ee;border:1px solid #b9cfb9;border-radius:14px;padding:16px;margin:16px 0}
+@media(max-width:640px){
+ .cl-list label{padding:13px 8px}.cl-box{width:26px;height:26px}
+ .cl-sec summary{padding:15px 14px}
+ #interactive-checklist .cl-sticky{position:sticky;top:0;background:#fff;z-index:5;padding:10px 0;border-bottom:1px solid #e4def0}
+ .cl-jump{display:flex;gap:8px;overflow-x:auto;padding:8px 0;-webkit-overflow-scrolling:touch}
+ .cl-jump a{flex:none;background:#eef4ee;border:1px solid #b9cfb9;border-radius:99px;padding:7px 12px;text-decoration:none;font-size:13px;font-weight:bold}
+ .compare-table{font-size:13px}.compare-table th,.compare-table td{padding:7px}
+}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rockhounding Shop: Gear, Kits, Hammers & Field Guides | Rockhound Maps", "description": "Shop rockhounding gear by category: rock hammers, geology kits, collecting bags, tumblers, field guides and lights, with best-of and vs buying guides.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What gear do I need to start rockhounding?", "acceptedAnswer": {"@type": "Answer", "text": "A rock hammer or geology kit, eye protection, a collecting bag, sturdy footwear, water and a regional field guide."}}, {"@type": "Question", "name": "Do you test the products in this shop?", "acceptedAnswer": {"@type": "Answer", "text": "Picks are research-based from manufacturer and listing specifications, clearly labelled as such."}}, {"@type": "Question", "name": "Why do prices only show on Amazon?", "acceptedAnswer": {"@type": "Answer", "text": "Prices change constantly; Amazon shows the current price when you click through."}}, {"@type": "Question", "name": "Can I collect rocks anywhere on a map?", "acceptedAnswer": {"@type": "Answer", "text": "No. Always confirm land ownership, access and collecting rules before collecting."}}]}</script></head>
 <body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a><nav><a href="/">Shop</a><a href="rockhounding">Rockhounding</a><a href="camping">Camping</a><a href="hiking">Hiking</a><a href="articles">Guides &amp; comparisons</a><a href="rockhounding-kit-checklist">Checklist</a><a href="https://rockhoundmaps.com">Find locations</a></nav></header>
 <main><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Picks are research-based from listing specifications unless stated otherwise — check Amazon for current price, options and included items. Product images are illustrations; see the listing for exact appearance.</p>
@@ -164,7 +185,7 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <br><button class="button" type="submit">Get the checklist</button>
 </form>
 <p><small>We use Formspree to process signups. Questions? Email <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a>.</small></p></section>
-</main><footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a> · <a href="articles">All guides</a></p>
+<section class="community-box"><h2>From the Rockhound Maps community</h2><p>This shop supports <a href="https://rockhoundmaps.com">Rockhound Maps</a>, whose location guides cover collecting sites across all 50 US states, plus Canada. Guides here are research-based and updated as listings change — we do not publish invented ratings or testimonials.</p><p><strong>Used one of these picks in the field?</strong> Send your photo and a line about where you used it to <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a> and, with your permission, we will feature real reader setups here.</p></section></main><footer><p>Rockhound Maps Field Shop · <a href="disclosure">Affiliate disclosure</a> · <a href="about">How we choose</a> · <a href="articles">All guides</a></p>
 <small>Confirm collecting rules with the land manager before every trip. Gear never grants permission to collect.</small><p>Location guides: <a href="https://rockhoundmaps.com">rockhoundmaps.com</a> (US) · <a href="https://ca.rockhoundmaps.com">ca.rockhoundmaps.com</a> (Canada). Always confirm access and collecting rules before you collect.</p></footer>
 <script>
 document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){

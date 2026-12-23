@@ -72,6 +72,27 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 .cl-tx{flex:1}.cl-tx small{display:block;color:#526053}.cl-star{color:#b7791f;font-weight:bold}
 .cl-list input:checked ~ .cl-tx{text-decoration:line-through;color:#6b6580}
 @media print{header,footer,.sticky-cta,form,.cl-btn{display:none!important}.cl-sec{break-inside:avoid}}
+
+.compare-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.compare-table th,.compare-table td{border:1px solid #d8cfae;padding:9px 10px;text-align:left;vertical-align:top}
+.compare-table th{background:#294b37;color:#fff}
+.compare-table tr:nth-child(even) td{background:#f7f5ee}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.paired-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.paired-grid a{display:block;background:#fff;border:1px solid #d8cfae;border-radius:12px;padding:14px;text-decoration:none}
+.paired-grid a:hover{border-color:#294b37}
+.visual-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+.visual-strip figure{margin:0}.visual-strip img{width:100%;height:150px;object-fit:cover;border-radius:12px}
+.visual-strip figcaption{font-size:12px;color:#526053;margin-top:4px}
+.community-box{background:#eef4ee;border:1px solid #b9cfb9;border-radius:14px;padding:16px;margin:16px 0}
+@media(max-width:640px){
+ .cl-list label{padding:13px 8px}.cl-box{width:26px;height:26px}
+ .cl-sec summary{padding:15px 14px}
+ #interactive-checklist .cl-sticky{position:sticky;top:0;background:#fff;z-index:5;padding:10px 0;border-bottom:1px solid #e4def0}
+ .cl-jump{display:flex;gap:8px;overflow-x:auto;padding:8px 0;-webkit-overflow-scrolling:touch}
+ .cl-jump a{flex:none;background:#eef4ee;border:1px solid #b9cfb9;border-radius:99px;padding:7px 12px;text-decoration:none;font-size:13px;font-weight:bold}
+ .compare-table{font-size:13px}.compare-table th,.compare-table td{padding:7px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What to bring rockhounding", "description": "Rockhounding kit checklist by trip type: beach agate, desert geodes, fee mines, fossil hunting and UV mineral trips. Tools, safety and specimen storage.", "author": {"@type": "Organization", "name": "Rockhound Maps"}, "mainEntityOfPage": "https://shop.rockhoundmaps.com/rockhounding-kit-checklist"}</script></head>
 <body><header><a href="/"><img src="images/rockhound-maps-logo.jpg" alt="Rockhound Maps" width="48" height="48" style="vertical-align:middle"> Rockhound Maps — Field Shop</a>
@@ -134,7 +155,7 @@ p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
 <p><small>We use Formspree to process signups. Questions? Email <a href="mailto:info@rockhoundmaps.com">info@rockhoundmaps.com</a>.</small></p></section>
 <section class="card"><h2>Download the checklist PDF</h2><p><a class="button" href="rockhounding-gear-checklist.pdf" download>Download checklist PDF</a></p></section><section class="card" id="interactive-checklist"><h2>Interactive field checklist — tap to tick</h2>
 <p>Your progress is saved on this device. ★ marks essentials. Open the trip-type sections that match where you are headed, tick items as you pack, then download your list.</p>
-<div class="cl-bar"><i id="cl-fill"></i></div><div class="cl-row"><span id="cl-count">0 of 76 packed</span><span><button type="button" class="cl-btn" id="cl-expand">Expand all</button> <button type="button" class="cl-btn" id="cl-reset">Clear all</button></span></div>
+<nav class="cl-jump" aria-label="Checklist sections"><a href="#interactive-checklist">Every trip</a><a href="#interactive-checklist">Power</a><a href="#interactive-checklist">Safety</a><a href="#interactive-checklist">Before you leave</a><a href="#interactive-checklist">Beach</a><a href="#interactive-checklist">Desert</a><a href="#interactive-checklist">Fee mine</a><a href="#interactive-checklist">Night UV</a><a href="#interactive-checklist">After trip</a></nav><div class="cl-sticky"><div class="cl-bar"><i id="cl-fill"></i></div><div class="cl-row"><span id="cl-count">0 of 76 packed</span><span><button type="button" class="cl-btn" id="cl-expand">Expand all</button> <button type="button" class="cl-btn" id="cl-reset">Clear all</button></span></div>
 <details class="cl-sec" style="--h:262" open><summary><span class="cl-ic">🎒</span><span class="cl-tt"><b>Every trip</b><small>Pack these for any outing</small></span><span class="cl-ct" data-sec="core"></span></summary><ul class="cl-list">
 <li><label><input type="checkbox" class="cl-box" data-k="core0" data-s="core" data-label="Rock hammer / geology kit" data-sec-name="Every trip"><span>🔨</span><span class="cl-tx">Rock hammer / geology kit</span> <span class="cl-star" title="Essential">★</span></label></li>
 <li><label><input type="checkbox" class="cl-box" data-k="core1" data-s="core" data-label="Safety glasses (ANSI Z87.1 or better)" data-sec-name="Every trip"><span>🥽</span><span class="cl-tx">Safety glasses (ANSI Z87.1 or better)<small>Wear whenever anyone is striking rock</small></span> <span class="cl-star" title="Essential">★</span></label></li>
